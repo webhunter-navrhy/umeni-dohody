@@ -1,0 +1,371 @@
+{
+ "namitky": [
+  {
+   "id": "naucite",
+   "text": "Kurzů vyjednávání už jsem pár absolvoval."
+  },
+  {
+   "id": "osnova",
+   "text": "Co přesně se tam budeme učit?"
+  },
+  {
+   "id": "kolo",
+   "text": "Teorie je hezká. Jak to vypadá u stolu?"
+  },
+  {
+   "id": "prubeh",
+   "text": "Na tři dny v kuse nemám čas."
+  },
+  {
+   "id": "pro-koho",
+   "text": "Je to vůbec pro mě?"
+  },
+  {
+   "id": "lektor",
+   "text": "Kdo to vlastně vede?"
+  },
+  {
+   "id": "reference",
+   "text": "Bude to fungovat i u nás?"
+  },
+  {
+   "id": "terminy",
+   "text": "Kolik to stojí a kdy?"
+  }
+ ],
+ "ziskate": [
+  "Konkrétní účinné postupy napasované na vaše každodenní vyjednávání.",
+  "Naučíte se zbytečně neustupovat a odnést si maximum z každého jednání.",
+  "Nenecháte se zahnat do kouta ani nejnáročnějším protivníkem.",
+  "Vyjednávání se pro vás stane hrou, která vás baví."
+ ],
+ "osnova": [
+  {
+   "id": "psychologie",
+   "kratce": "Psychologie",
+   "nazev": "Psychologie vyjednávání a meze lidské racionality",
+   "uvod": "Naučím vás ty nejlepší triky z psychologie ovlivňování.",
+   "body": [
+    "Fungování naší mysli – systém „rychlý“ a „pomalý“, jak pracují a proč je nutné je znát.",
+    "Kognitivní biasy, kotvení, ohýbání reality, fungování asociací a jejich využití ve vyjednávání.",
+    "Dvojznačnost a dělání úsudků.",
+    "Známost a kognitivní vypětí – jak je využíváte a jak je lze využít.",
+    "Kognitivní snadnost a její využití ve vyjednávání, ostražitost a využití v kombinaci s reflexí.",
+    "Využití ukotvení a základních heuristik ve vyjednávání.",
+    "Rychlé závěry a konfirmační zkreslení – jak se jim vyhnout a jak je využít.",
+    "Práce s emocemi, jak klást otázky, jak využít empatii.",
+    "Aktivní naslouchání, zájmy, pozice, reflexe.",
+    "Co je averze ke ztrátě a jak ji využít.",
+    "Acknowledgement: kdy využít, jak správně postupovat a jak využít pro dosažení cílů.",
+    "Psychologie a správný postup vedení vyjednávání při konfliktech zájmů."
+   ]
+  },
+  {
+   "id": "techniky",
+   "kratce": "Techniky",
+   "nazev": "Základní a pokročilé techniky vyjednávání",
+   "uvod": "Naučíte se účinné techniky a myslet jako vyjednavač.",
+   "body": [
+    "Navrhování ceny, techniky a psychologie práce s ústupky, reakce na protinávrh.",
+    "Techniky a psychologický rámec, jak snížit a zvýšit tlak ve vyjednávání, rámování vyjednávání a dohody.",
+    "Jak vyjednávat s lidmi, kteří nechtějí vyjednávat.",
+    "Jak odblokovat situaci, jak reagovat na poziční vyjednávání.",
+    "Jak si vybudovat páku a jak ji využít, normy.",
+    "Analýza alternativ a BATNA – nejlepší alternativa k nedohodě a její využití.",
+    "Příprava na vyjednávání, cíle ve vyjednávání.",
+    "ZOPA, zájmy a pozice, jak se dostat pod povrch pozice protistrany.",
+    "Orientace v procesu vyjednávání (fáze vyjednávání).",
+    "Principiální vyjednávání: co to je, jak zarámovat vyjednávání, aby nám princip „hrál do karet“.",
+    "Jak se bránit nekonstruktivnímu chování, manipulaci, trikům a nátlaku při vyjednávání.",
+    "Technika svěráku, fait accompli atd.",
+    "Deeskalace a řešení konfliktů, řešení obtížných situací."
+   ]
+  },
+  {
+   "id": "simulace",
+   "kratce": "Simulace",
+   "nazev": "Simulace a rozbor vyjednávání",
+   "uvod": "Přenesete vše do praxe a budete to umět ihned použít.",
+   "body": [
+    "Vyjednávat se naučíte jen tréninkem, proto budete každý den 3–4× vyjednávat.",
+    "Vaše vyjednávání rozebíráme, děláme zpětný rozbor.",
+    "Formulujeme účinnější postup, odstraníme chyby, pochopíte psychologický kontext.",
+    "Ihned po kurzu budete vyjednávat jinak, stejně jako stovky lidí před vámi. Výsledky budou pozitivní, citelné a finanční."
+   ]
+  }
+ ],
+ "hra": {
+  "start": 480,
+  "kotva": 300,
+  "zadani": "Prodáváte roční servis za 480 000 Kč. Sedíte naproti nákupčí, která ho chce – ale levně.",
+  "tahy": [
+   {
+    "nazev": "Kotva",
+    "replika": "Rozpočet máme 300 tisíc. Víc na to opravdu nemáme.",
+    "moznosti": [
+     {
+      "text": "„Tak se potkejme v půlce. 390 tisíc.“",
+      "zmena": -90,
+      "body": 0,
+      "rozbor": "Nechali jste se ukotvit. Její číslo se stalo středem jednání a vy jste ustoupili o 90 tisíc, aniž byste cokoli získali.",
+      "tema": "Kotvení, práce s ústupky"
+     },
+     {
+      "text": "„Rozumím. Z čeho těch 300 vychází a co všechno má za ně pokrýt?“",
+      "zmena": 0,
+      "body": 1,
+      "rozbor": "Kotvu jste nepřijali ani nesmetli. Otázkou se dostáváte pod povrch její pozice k zájmům – a zjistíte, kde je skutečný prostor.",
+      "tema": "ZOPA, zájmy a pozice"
+     },
+     {
+      "text": "„Za 300 to neuděláme, to je pod našimi náklady.“",
+      "zmena": 0,
+      "body": 0,
+      "rozbor": "Cenu jste udrželi, ale postavili jste se proti ní pozicí. Jednání se zasekne a další krok je zase na ní.",
+      "tema": "Poziční vyjednávání"
+     }
+    ]
+   },
+   {
+    "nazev": "Svěrák",
+    "replika": "Ale s cenou musíte něco udělat. Konkurence nám nabídla lepší podmínky.",
+    "moznosti": [
+     {
+      "text": "„Kolik vám nabídli? Půjdeme pod ně.“",
+      "zmena": -60,
+      "body": 0,
+      "rozbor": "Svěrák zafungoval: jedna neurčitá věta a slevili jste naslepo – ani nevíte, jestli nabídka konkurence existuje.",
+      "tema": "Technika svěráku"
+     },
+     {
+      "text": "„Co přesně znamená ‚něco‘? O kolik jsme podle vás daleko?“",
+      "zmena": 0,
+      "body": 1,
+      "rozbor": "Přesně tak se svěrák neutralizuje: ona musí říct konkrétní číslo a vy získáváte informaci, ne ztrácíte peníze.",
+      "tema": "Technika svěráku, reakce na protinávrh"
+     },
+     {
+      "text": "„Když vypustíme školení obsluhy, můžeme jít o 40 tisíc níž.“",
+      "zmena": -40,
+      "body": 1,
+      "rozbor": "Ústupek jen výměnou za protiplnění. Cena klesla, ale hodnota pro vás zůstala – a ukázali jste, že sleva má vždy svou cenu.",
+      "tema": "Práce s ústupky, rámování dohody"
+     }
+    ]
+   },
+   {
+    "nazev": "Hotová věc",
+    "replika": "Smlouvu jsme už upravili na 350 tisíc a podepsali. Stačí ji poslat zpátky.",
+    "moznosti": [
+     {
+      "text": "Podepíšete. Hlavně ať obchod neuteče.",
+      "zmena": "350",
+      "body": 0,
+      "rozbor": "Fait accompli: hotová věc vás postavila před volbu „vzít, nebo ztratit“ a vy jste vzali. Přesně na to tah spoléhá.",
+      "tema": "Fait accompli, triky a nátlak"
+     },
+     {
+      "text": "„Děkuji. Tahle verze neodpovídá tomu, co jsme probrali – posílám návrh s naší domluvenou cenou.“",
+      "zmena": 0,
+      "body": 1,
+      "rozbor": "Hotovou věc jste klidně neuznali a vrátili jednání tam, kde skutečně je. Bez útoku, bez ústupku.",
+      "tema": "Obrana proti nátlaku, BATNA"
+     },
+     {
+      "text": "„Tohle je nefér. Takhle se jednat nedá.“",
+      "zmena": 0,
+      "body": 0,
+      "rozbor": "Emoce převzaly řízení. Cenu zatím držíte, ale jednání eskaluje a protistrana se zakope.",
+      "tema": "Deeskalace a řešení konfliktů"
+     }
+    ]
+   }
+  ]
+ },
+ "prubeh": [
+  {
+   "co": "Den 1",
+   "typ": "den",
+   "text": "Teorie a techniky, mezi nimi 3–4 simulace vyjednávání s rozborem."
+  },
+  {
+   "co": "1 týden",
+   "typ": "pauza",
+   "text": "Abyste mohli vše vstřebat."
+  },
+  {
+   "co": "Den 2",
+   "typ": "den",
+   "text": "Další techniky a znovu 3–4 simulace. Vyjednávat se naučíte jen tréninkem."
+  },
+  {
+   "co": "cca 6 týdnů",
+   "typ": "praxe",
+   "text": "Vše si mezitím zažijete a vyzkoušíte ve skutečných jednáních."
+  },
+  {
+   "co": "Den 3",
+   "typ": "den",
+   "text": "Vrátíte se se zkušenostmi z praxe a společně to doladíme."
+  }
+ ],
+ "pro_koho": [
+  {
+   "kdo": "Obchod a prodej",
+   "text": "Jednáte o ceně, slevách a podmínkách a nechcete ustupovat zbytečně."
+  },
+  {
+   "kdo": "Nákup a category management",
+   "text": "Vyjednáváte s dodavateli a potřebujete poznat jejich triky dřív, než zaberou."
+  },
+  {
+   "kdo": "Vedení firem a týmů",
+   "text": "Rozhodujete o velkých dohodách, partnerstvích a konfliktech zájmů."
+  },
+  {
+   "kdo": "Specialisté a úřady",
+   "text": "Hájíte zájmy své organizace u partnerů, regulátorů nebo ve sporných případech."
+  }
+ ],
+ "reference": {
+  "hlavni": {
+   "text": "Je to jeden z mála kurzů soft-skill zaměření, u kterého jsem zažil viditelný a významný nárůst v dovednostech. Dvoudenní školení obsahuje správný mix teorie, příkladů a praktických cvičení. Praktických „simulací“ vyjednávání ve dvojicích jsme za 2 dny zažili více než 6. Překvapilo nás, že okamžitě po absolvování kurzu jsme byli schopni v jednáních a ve vyjednáváních naučené praktiky dost sebevědomě používat a s dobrými výsledky.",
+   "kdo": "Patrik Nový",
+   "role": "Director, KB SmartSolutions + FinTech + Crypto/Blockchain",
+   "zdroj": "reference z LinkedInu"
+  },
+  "dalsi": [
+   {
+    "text": "Jednání s obchodními partnery je mojí pracovní náplní již řadu let, přesto mě tento kurz přiučil spoustě nových technik… Je vhodný jak pro zkušené, tak i pro začínající vyjednavače.",
+    "kdo": "Zdeněk Havelka",
+    "role": "Senior Category Manager, Lagardère Travel Retail"
+   },
+   {
+    "text": "Konečně jsem měla čas zamyslet se nad vlastními slabinami, jak si na ně dát pozor, a zároveň rozpoznat způsob vyjednávání protistrany.",
+    "kdo": "Markéta Častková",
+    "role": "Category Manager, Lagardère Travel Retail"
+   },
+   {
+    "text": "Kurz předčil v dobrém všechna má očekávání, a to i přesto, že můj kolega ho vychválil, a tím pádem jsem do kurzu šel už tak s dost vysokým očekáváním (kotvou).",
+    "kdo": "účastník tréninku",
+    "role": "Digiteq Automotive"
+   },
+   {
+    "text": "V prosinci naši kolegové z obchodního oddělení absolvovali tento dvoudenní trénink a pro velký úspěch si nakonec, i přes náročnost tréninku, přidali třetí setkání i v březnu!",
+    "kdo": "Lagardère Travel Retail",
+    "role": "firemní příspěvek na LinkedInu, 21. 3. 2024"
+   }
+  ],
+  "digiteq_ziskate": {
+   "text": "Z tréninku si odnáším řadu podnětů, přestože to byl můj už několikerý kurz vyjednávání. Velkým kladem byl trénink na konkrétních simulacích vyjednávání: skvělé do praxe.",
+   "kdo": "účastník tréninku",
+   "role": "Digiteq Automotive"
+  }
+ },
+ "loga": [
+  [
+   "cez",
+   "Skupina ČEZ"
+  ],
+  [
+   "kb",
+   "Komerční banka"
+  ],
+  [
+   "mpo",
+   "Ministerstvo průmyslu a obchodu"
+  ],
+  [
+   "mzp",
+   "Ministerstvo životního prostředí"
+  ],
+  [
+   "lesy-cr",
+   "Lesy České republiky"
+  ],
+  [
+   "cpi",
+   "CPI Property Group"
+  ],
+  [
+   "lagardere",
+   "Lagardère Travel Retail"
+  ],
+  [
+   "schott",
+   "SCHOTT"
+  ],
+  [
+   "czech-coal",
+   "Czech Coal"
+  ],
+  [
+   "cerge-ei",
+   "CERGE-EI"
+  ],
+  [
+   "wood",
+   "Wood & Company"
+  ],
+  [
+   "digiteq",
+   "Digiteq Automotive"
+  ],
+  [
+   "fidurock",
+   "Fidurock"
+  ],
+  [
+   "tarpan",
+   "Tarpan Partners"
+  ],
+  [
+   "alltube",
+   "Alltub Group"
+  ]
+ ],
+ "terminy": [
+  {
+   "dny": [
+    "12. 1.",
+    "19. 1.",
+    "23. 2."
+   ],
+   "popis": "12. a 19. ledna + 23. února"
+  },
+  {
+   "dny": [
+    "16. 3.",
+    "23. 3.",
+    "27. 4."
+   ],
+   "popis": "16. a 23. března + 27. dubna"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Kolik lidí je ve skupině?",
+   "a": "Šest až deset. Trénink se uskuteční, když se naplní minimální kapacita šesti účastníků – menší skupina by neměla s kým vyjednávat."
+  },
+  {
+   "q": "Proč je třetí den až po šesti týdnech?",
+   "a": "První dva dny proběhnou s odstupem jednoho týdne, abyste mohli vše vstřebat. Třetí den je zhruba po šesti týdnech: mezitím si techniky vyzkoušíte ve skutečných jednáních a na třetím setkání je společně doladíme."
+  },
+  {
+   "q": "Kde se trénink koná?",
+   "a": "V Praze nebo v blízkém okolí. Přesné místo upřesníme přihlášeným účastníkům."
+  },
+  {
+   "q": "Jak se platí?",
+   "a": "Po registraci přejdete rovnou k online objednávce a platbě. Cena tréninku je 44 000 Kč za účastníka."
+  },
+  {
+   "q": "Dá se trénink udělat jen pro naši firmu?",
+   "a": "Ano. Trénink se připravuje na míru podle požadavků a praxe klientů – například obchodní oddělení Lagardère Travel Retail ho absolvovalo jako firemní trénink a pro velký úspěch si přidalo třetí setkání. Napište, co řešíte, a domluvíme se."
+  },
+  {
+   "q": "Hodí se, když už jsem kurz vyjednávání absolvoval?",
+   "a": "Účastníci to tak popisují: „Z tréninku si odnáším řadu podnětů, přestože to byl můj už několikerý kurz vyjednávání.“ Rozdíl dělají simulace – každý den 3–4 jednání s rozborem."
+  }
+ ]
+}

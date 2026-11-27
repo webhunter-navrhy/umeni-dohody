@@ -1,0 +1,247 @@
+{
+ "slug": "umeni-dohody",
+ "zdroj_url": "https://umenidohody.cz/",
+ "firma": "Umění dohody – veřejný trénink vyjednávání (doc. Ing. Ondřej Vojáček, Ph.D.)",
+ "obor": [
+  "veřejný třídenní trénink vyjednávání pro jednotlivce (Praha)"
+ ],
+ "ico": "03253384",
+ "ares": "IČ 03253384, Krumlovská 527/4, 140 00 Praha 4 – Michle, vydal úřad MČ Praha 4 (patička umenidohody.cz); na webu uvedena i InfluenceIQ s.r.o., IČO 21169896, Černošice ev. č. 800, 252 28",
+ "mesto": "Praha",
+ "kontakty": {
+  "osoba": "doc. Ing. Ondřej Vojáček, Ph.D.",
+  "telefon": "+420 731 407 976",
+  "email": "ondrej.vojacek@gmail.com",
+  "adresa": "Krumlovská 527/4, 140 00 Praha 4 – Michle",
+  "zdroj": "https://umenidohody.cz/ (homepage, staženo 27. 11. 2026) – sekce kontakt a patička"
+ },
+ "logo": {
+  "soubory": [
+   "static/logo.svg (potrace vektorizace PNG, beze změny tvaru, barva #15232b)",
+   "static/logo.png (originál 448×219)"
+  ],
+  "popis": "monogram V + nápis „Váš Vyjednavač“ (písmo typu Cinzel)",
+  "zdroj": "https://umenidohody.cz/wp-content/uploads/2020/08/LOGO.png (logo + favicon)",
+  "poznamka": "ondrejvojacek.cz má jiné logo (VO navy) – druhý návrh ho používá, tady záměrně logo umenidohody.cz"
+ },
+ "barvy": {
+  "petrolej": "#0e5c80",
+  "modra": "#158ebf",
+  "svetle_modra": "#27a8d7",
+  "cervena_cta": "tlačítka registrace",
+  "zdroj": "CSS a vzhled umenidohody.cz (WordPress/Elementor)"
+ },
+ "pismo_puvodni": "WordPress šablona; logo v písmu typu Cinzel → nový návrh Cinzel (display) + Albert Sans",
+ "fotky": [
+  {
+   "soubor": "img/A13A0163.jpg",
+   "popis": "lektor mezi účastníky, slajdy o vlivu (hero na původním webu), 1200×800",
+   "zdroj": "https://umenidohody.cz/wp-content/uploads/ (fotky z tréninků)"
+  },
+  {
+   "soubor": "img/A13A0210.jpg",
+   "popis": "celý sál s trámy, projekce, účastníci, 1200×800",
+   "zdroj": "https://umenidohody.cz/wp-content/uploads/ (fotky z tréninků)"
+  },
+  {
+   "soubor": "img/A13A0372-1.jpg",
+   "popis": "lektor u stolu, úsměv do objektivu, 1200×800",
+   "zdroj": "https://umenidohody.cz/wp-content/uploads/ (fotky z tréninků)"
+  },
+  {
+   "soubor": "img/A13A0529.jpg",
+   "popis": "lektor vysvětluje u stolu, 1200×800",
+   "zdroj": "https://umenidohody.cz/wp-content/uploads/ (fotky z tréninků)"
+  },
+  {
+   "soubor": "img/A13A0331.jpg",
+   "popis": "výklad u slajdu Technika práce s ústupky, 1200×800",
+   "zdroj": "https://umenidohody.cz/wp-content/uploads/ (fotky z tréninků)"
+  },
+  {
+   "soubor": "img/A13A0553.jpg",
+   "popis": "rozhovor s účastníky, 1200×800",
+   "zdroj": "https://umenidohody.cz/wp-content/uploads/ (fotky z tréninků)"
+  },
+  {
+   "soubor": "img/A13A0059.jpg",
+   "popis": "lektor gestikuluje u okna, 1200×800",
+   "zdroj": "https://umenidohody.cz/wp-content/uploads/ (fotky z tréninků)"
+  },
+  {
+   "soubor": "img/MAR07457.jpg",
+   "popis": "simulace ve trojici, papírové zadání, 2000×1334 (zmenšeno na 1600)",
+   "zdroj": "https://umenidohody.cz/wp-content/uploads/ (fotky z tréninků)"
+  },
+  {
+   "soubor": "img/MAR07448.jpg",
+   "popis": "simulace, papíry na stole",
+   "zdroj": "https://umenidohody.cz/wp-content/uploads/ (fotky z tréninků)"
+  },
+  {
+   "soubor": "img/MAR07345.jpg",
+   "popis": "simulace, účastník čte zadání",
+   "zdroj": "https://umenidohody.cz/wp-content/uploads/ (fotky z tréninků)"
+  },
+  {
+   "soubor": "img/MAR07365.jpg",
+   "popis": "simulace, zadání v rukou",
+   "zdroj": "https://umenidohody.cz/wp-content/uploads/ (fotky z tréninků)"
+  },
+  {
+   "soubor": "img/MAR07241.jpg",
+   "popis": "slajd Rezervační cena (reserved price)",
+   "zdroj": "https://umenidohody.cz/wp-content/uploads/ (fotky z tréninků)"
+  },
+  {
+   "soubor": "img/MAR07304.jpg",
+   "popis": "rozdávání zadání simulace",
+   "zdroj": "https://umenidohody.cz/wp-content/uploads/ (fotky z tréninků)"
+  },
+  {
+   "soubor": "img/MAR07312.jpg",
+   "popis": "rozdávání zadání",
+   "zdroj": "https://umenidohody.cz/wp-content/uploads/ (fotky z tréninků)"
+  },
+  {
+   "soubor": "img/MAR07321-1.jpg",
+   "popis": "lektor u notebooku, úsměv",
+   "zdroj": "https://umenidohody.cz/wp-content/uploads/ (fotky z tréninků)"
+  },
+  {
+   "soubor": "img/MAR07408.jpg",
+   "popis": "účastnice gestikuluje, lektor se směje",
+   "zdroj": "https://umenidohody.cz/wp-content/uploads/ (fotky z tréninků)"
+  },
+  {
+   "soubor": "img/MAR07300-1.jpg",
+   "popis": "lektor u projekce",
+   "zdroj": "https://umenidohody.cz/wp-content/uploads/ (fotky z tréninků)"
+  },
+  {
+   "soubor": "img/MAR07466.jpg",
+   "popis": "simulace, gesto lektora",
+   "zdroj": "https://umenidohody.cz/wp-content/uploads/ (fotky z tréninků)"
+  }
+ ],
+ "fakta": [
+  {
+   "typ": "claim",
+   "text": "Vyjednávejte jako špičky z Harvardu, FBI, Yale",
+   "zdroj": "https://umenidohody.cz/ (homepage, staženo 27. 11. 2026) H1"
+  },
+  {
+   "typ": "claim",
+   "text": "Třídenní komplexní trénink, který z vás udělá mistry za jednacím stolem",
+   "zdroj": "https://umenidohody.cz/ (homepage, staženo 27. 11. 2026)"
+  },
+  {
+   "typ": "claim",
+   "text": "Trénink připravený a vedený profesionálem, který denně vyjednává",
+   "zdroj": "https://umenidohody.cz/ (homepage, staženo 27. 11. 2026)"
+  },
+  {
+   "typ": "co_ziskam",
+   "text": [
+    "Konkrétní účinné postupy napasované na vaše každodenní vyjednávání",
+    "Naučím se zbytečně neustupovat a odnést si maximum z každého jednání",
+    "Nenechám se zahnat do kouta ani nejnáročnějším protivníkem",
+    "Vyjednávání se pro mě stane hrou, která mě baví"
+   ],
+   "zdroj": "https://umenidohody.cz/ (homepage, staženo 27. 11. 2026) sekce CO ZÍSKÁM"
+  },
+  {
+   "typ": "spojime_3_veci",
+   "text": [
+    "Psychologie vyjednávání – naučím vás ty nejlepší triky z psychologie ovlivňování",
+    "Trénink vyjednávání – přenesete vše do praxe a budete to umět ihned použít",
+    "Strategie, techniky – naučíte se účinné techniky a myslet jako vyjednavač"
+   ],
+   "zdroj": "https://umenidohody.cz/ (homepage, staženo 27. 11. 2026)"
+  },
+  {
+   "typ": "osnova",
+   "text": "3 bloky: Psychologie vyjednávání a meze lidské racionality (12 bodů) / Základní a pokročilé techniky vyjednávání (13 bodů) / Simulace a rozbor vyjednávání (4 body) – plné znění v _data/obsah.json",
+   "zdroj": "https://umenidohody.cz/ (homepage, staženo 27. 11. 2026) sekce osnova"
+  },
+  {
+   "typ": "format",
+   "text": "První 2 dny proběhnou s odstupem 1 týdne, abyste mohli vše vstřebat. 3. den proběhne s odstupem cca 6 týdnů. Vše si mezitím zažijete a vyzkoušíte. Společně to doladíme.",
+   "zdroj": "https://umenidohody.cz/ (homepage, staženo 27. 11. 2026) poznámka * u termínů"
+  },
+  {
+   "typ": "kapacita",
+   "text": "Pro 6–10 účastníků; trénink se uskuteční v případě naplnění minimální kapacity 6 lidí",
+   "zdroj": "https://umenidohody.cz/ (homepage, staženo 27. 11. 2026) termíny a poznámka **"
+  },
+  {
+   "typ": "misto",
+   "text": "Praha a blízké okolí (bude upřesněno)",
+   "zdroj": "https://umenidohody.cz/ (homepage, staženo 27. 11. 2026)"
+  },
+  {
+   "typ": "cena",
+   "text": "44.000 Kč (bez uvedení DPH)",
+   "zdroj": "https://umenidohody.cz/ (homepage, staženo 27. 11. 2026)"
+  },
+  {
+   "typ": "registrace",
+   "text": "Registrovat a přejít k placení → objednávka přes SimpleShop.cz („Skvělé rozhodnutí! Registrujete se na trénink vyjednávání“)",
+   "zdroj": "https://umenidohody.cz/homeverejny-trenink_objednavka-2_/"
+  },
+  {
+   "typ": "simulace",
+   "text": "každý den 3–4× vyjednávat, rozbor, účinnější postup",
+   "zdroj": "https://umenidohody.cz/ (homepage, staženo 27. 11. 2026) blok 3"
+  },
+  {
+   "typ": "lektor",
+   "text": [
+    "Vyjednavač, konzultant, lektor",
+    "Své klienty úspěšně zastupuji od roku 2009 při důležitých jednáních a také ve sporných případech",
+    "České energetice jsem vyjednal výjimky za 14 mld. Kč",
+    "Českému státu jsem připravil úspěšnou vyjednávací strategii, jak udržet 10 mld. dotačních prostředků v ČR",
+    "Jsem autorem tréninku vyjednávání. Své klienty učím vyjednávat již 13 let",
+    "Kurzy postaveny na 17 letech praxe reálného vyjednávání",
+    "Přestaňte ustupovat. Jděte si pro výsledek"
+   ],
+   "zdroj": "https://umenidohody.cz/ (homepage, staženo 27. 11. 2026) sekce KDO JSEM"
+  },
+  {
+   "typ": "reference",
+   "text": "Patrik Nový (Director, KB SmartSolutions + FinTech + Crypto/Blockchain), 3 anonymní citace u loga Digiteq Automotive, firemní příspěvek Lagardère Travel Retail z LinkedInu 21. 3. 2024, Zdeněk Havelka (Lagardère, Senior Category Manager), Markéta Častková (Lagardère, Category Manager)",
+   "zdroj": "https://umenidohody.cz/ (homepage, staženo 27. 11. 2026) sekce reference (původně z LinkedInu)"
+  },
+  {
+   "typ": "klienti",
+   "text": "loga: ČEZ, Komerční banka, Lesy ČR, Ministerstvo životního prostředí, Ministerstvo průmyslu a obchodu, CPI Property Group, Lagardère, SCHOTT, Czech Coal, CERGE-EI, Fidurock, Tarpan, Digiteq, Wood & Company, Alltube, Digiteq Automotive",
+   "zdroj": "https://umenidohody.cz/ (homepage, staženo 27. 11. 2026) pruh log"
+  }
+ ],
+ "terminy": {
+  "puvodni": [
+   "12. a 19. ledna + 23. února",
+   "16. a 23. března + 27. dubna"
+  ],
+  "stav": "PROŠLÉ – vycházejí na pondělí roku 2026, k 27. 11. 2026 jsou v minulosti → v návrhu jako „ukázka – termíny doplníme“",
+  "zdroj": "https://umenidohody.cz/ (homepage, staženo 27. 11. 2026)"
+ },
+ "cilova_skupina": "lidé, kteří vyjednávají v práci: obchod, nákup (category manažeři), vedení firem, specialisté – odvozeno z referencí (KB, Lagardère, automotive); explicitní text „pro koho“ na webu není",
+ "ton": "sebevědomý, přímý, osobní (lektor mluví v 1. osobě), ale věcný",
+ "claimy": [
+  "Přestaňte ustupovat. Jděte si pro výsledek",
+  "Vyjednávejte jako špičky z Harvardu, FBI, Yale"
+ ],
+ "chybi": [
+  "aktuální termíny 2027 (původní jsou prošlé, v návrhu jako ukázka)",
+  "přesné místo konání (web uvádí „Praha a blízké okolí, bude upřesněno“)",
+  "zda je cena 44 000 Kč s DPH nebo bez; co je v ceně (občerstvení, materiály, certifikát?)",
+  "napojení přihlášky na SimpleShop / platbu (v návrhu demo formulář)",
+  "texty sekce „Pro koho“ a odpovědi FAQ mimo fakta webu – návrh ke schválení lektorem",
+  "texty hratelné ukázky simulace (repliky protistrany a rozbor) – napsané podle osnovy, ke kontrole lektorem",
+  "fotky A13A* jen v 1200 px – originály ve vyšším rozlišení",
+  "loga klientů ve vektoru / lepším rozlišení (část jen ~200 px)",
+  "obchodní podmínky a GDPR – odkaz vede na ondrejvojacek.cz, potvrdit"
+ ],
+ "_poznamka": "Fakta ze stažené homepage umenidohody.cz (scratchpad ud/home.html). „faith accomplish“ v osnově opraveno na „fait accompli“."
+}

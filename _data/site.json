@@ -1,0 +1,59 @@
+{
+  "slug": "umeni-dohody",
+  "nazev": "Umění dohody",
+  "url": "https://webhunter-navrhy.github.io/umeni-dohody/",
+  "base": "/umeni-dohody/",
+  "lang": "cs",
+  "popis": "Třídenní trénink vyjednávání v Praze pro 6–10 lidí. Psychologie, techniky a 3–4 simulace denně s rozborem. Vede doc. Ondřej Vojáček, vyjednavač od roku 2009.",
+  "navrh": true,
+  "domena": "",
+  "og_image": "A13A0163.jpg",
+  "logo": "logo.svg",
+  "theme_color": "#f2ebdf",
+  "typ": "EducationalOrganization",
+  "ico": "03253384",
+  "kontakt": {
+    "email": "ondrej.vojacek@gmail.com",
+    "telefon": "+420 731 407 976",
+    "adresa": {
+      "ulice": "Krumlovská 527/4",
+      "psc": "140 00",
+      "mesto": "Praha 4 – Michle",
+      "zeme": "CZ"
+    }
+  },
+  "oteviraci_doba": [],
+  "sameas": [],
+  "cenove_rozpeti": "44 000 Kč",
+  "formular": {
+    "endpoint": "",
+    "demo": true,
+    "predmet": "Přihláška na trénink vyjednávání"
+  },
+  "nav": [
+    {
+      "text": "Co se naučíte",
+      "href": "#naucite"
+    },
+    {
+      "text": "Osnova",
+      "href": "#osnova"
+    },
+    {
+      "text": "Zkuste si kolo",
+      "href": "#kolo"
+    },
+    {
+      "text": "Průběh",
+      "href": "#prubeh"
+    },
+    {
+      "text": "Lektor",
+      "href": "#lektor"
+    },
+    {
+      "text": "Termíny",
+      "href": "#terminy"
+    }
+  ]
+}
