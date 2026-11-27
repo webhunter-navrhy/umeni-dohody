@@ -1,0 +1,17 @@
+{
+  "znamka": 8,
+  "slabiny": [
+    "Osnova „Psychologie vyjednávání a meze lidské racionality“ (PC buňka 4, mobil 5–6) je 29 bodů drobného šedého textu ve třech hustých sloupcích, na mobilu je to přes dvě obrazovky souvislého seznamu. Oprava: záložky Psychologie / Techniky / Simulace, které nad osnovou už jsou, udělat funkční, aby byl vidět vždy jen jeden blok. Body zvětšit na 15–16 px a na mobilu dát každý blok do rozbalovacího panelu.",
+    "Mobilní hlavička obsahuje jen logo a štítek „Vaše otázky 8/8“. Chybí viditelná přihláška a počitadlo 8/8 (stejně jako karta „8 z 8“ v hero) je bez vysvětlení nesrozumitelné. QA navíc hlásí 7 radio a checkbox prvků 18×18 px ve formuláři přihlášky. Oprava: do mobilní hlavičky přidat červené tlačítko „Přihláška“ a štítek přejmenovat na „Menu“ nebo „8 otázek, které si kladete“. Radio a checkboxy zvětšit na 24 px a celý label udělat klikací s výškou aspoň 44 px.",
+    "Barvy klienta jsou málo vidět. Béžová pokrývá zhruba 80 % stránky, petrolejová #0e5c80 je jen v sekci „Zkuste si jedno kolo“ a v patičce a světle modrá #158ebf chybí úplně. Celek tak působí jako obecný „luxury beige“ editorial. Oprava: sekci „Termíny a přihláška“ nebo závěrečnou výzvu „Nejste si jistí, že je kurz pro vás?“ podložit petrolejovou. Římské číslice, kicker „Říkáte si“ a odkazy obarvit petrolejovou a světle modrou použít na aktivní termín ve výběru."
+  ],
+  "zavazne": [],
+  "silne": [
+    "Jasný oborový koncept: každá sekce začíná námitkou zákazníka („Říkáte si: …“) a odpovídá na ni, jak to dělá vyjednavač. Nahoře je interaktivní ukázka jednoho kola vyjednávání (480 000 Kč proti 300 000), která je poctivě označená jako ukázka se smyšlenými čísly.",
+    "Brand sedí: v hlavičce je logo V Váš Vyjednavač, nadpisy jsou v Cinzelu podle loga, CTA jsou červená jako na původním webu a háčky ve verzálkách (ONDŘEJ VOJÁČEK, ČASTÉ OTÁZKY) se vykreslují správně.",
+    "Všechna fakta mají zdroj v briefu: 14 mld., 10 mld., od roku 2009, 13 let, cena 44 000 Kč, 6–10 lidí, reference Patrika Nového a Lagardère i loga klientů. Prošlé termíny jsou výslovně označené „ukázka – termíny 2027 doplníme“.",
+    "Na webu jsou jen klientovy fotky z reálných tréninků a na žádné šířce nic nepřetéká. Konverze je jasná: v hero jsou parametry kurzu, je tu přihláška s výběrem termínu, časté otázky a na konci telefon i e-mail."
+  ],
+  "verdikt": "Silný, pravdivý redesign s vlastním nápadem z oboru vyjednávání, který je o třídu lepší než původní WordPress, takže se dá poslat. Před odesláním je dobré zpřehlednit osnovu, opravit mobilní hlavičku a ovládací prvky formuláře a víc použít petrolejovou barvu klienta.",
+  "_hash": "8b0cea9e815b0435ba615a35ce9c3a489b6db3d1"
+}

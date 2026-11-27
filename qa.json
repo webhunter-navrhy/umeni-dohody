@@ -1,9 +1,8 @@
 {
-  "url": "http://localhost:8781/umeni-dohody/",
+  "url": "https://webhunter-navrhy.github.io/umeni-dohody/",
   "ok": true,
   "chyby": [],
   "varovani": [
-    "Web má noindex (u ostrého webu pravděpodobně chyba)",
     "Dotykové cíle <40 px na mobilu: 7× (např. input \"\" 18×18; input \"\" 18×18; input \"\" 18×18; input \"\" 18×18)"
   ],
   "metriky": {
@@ -33,16 +32,16 @@
         "pocet_pretekajicich": 0
       }
     },
-    "preneseno_PC_MB": 0.8,
+    "preneseno_PC_MB": 0.74,
     "nejvetsi_obrazek_PC": {
       "kB": 112,
-      "url": "http://localhost:8781/umeni-dohody/img/A13A0210-1200.webp"
+      "url": "https://webhunter-navrhy.github.io/umeni-dohody/img/A13A0210-1200.webp"
     },
     "snimku_PC": 15,
-    "preneseno_mobil_MB": 1.04,
+    "preneseno_mobil_MB": 0.96,
     "nejvetsi_obrazek_mobil": {
       "kB": 112,
-      "url": "http://localhost:8781/umeni-dohody/img/A13A0210-1200.webp"
+      "url": "https://webhunter-navrhy.github.io/umeni-dohody/img/A13A0210-1200.webp"
     },
     "snimku_mobil": 20,
     "seo": {
