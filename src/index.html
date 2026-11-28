@@ -91,7 +91,10 @@
 </section>
 
 <section class="citat-pas" aria-label="Reference účastníka">
-  <div class="wrap">
+  <figure class="citat-foto">
+    {{ img('MAR07466.jpg', 'Lektor vysvětluje postup dvěma účastnicím u jednacího stolu', sizes='(max-width: 1040px) 100vw, 50vw') }}
+  </figure>
+  <div class="citat-in">
     <blockquote class="velky-citat">
       <p>„{{ o.reference.digiteq_ziskate.text|v }}“</p>
       <footer>{{ o.reference.digiteq_ziskate.kdo|capitalize }}, <span>{{ o.reference.digiteq_ziskate.role }}</span></footer>
@@ -143,6 +146,12 @@
     </div>
   </div>
 </section>
+
+{# ───────── FOTO PÁS 2 ───────── #}
+<figure class="pas pas-2" aria-label="Z tréninku">
+  {{ img('A13A0553.jpg', 'Lektor se smíchem rozebírá s účastníky jejich vyjednávání', sizes='100vw', cls='pas-img') }}
+  <figcaption class="wrap"><span>Zpětný rozbor</span>{{ 'Vaše vyjednávání rozebíráme, formulujeme účinnější postup a odstraníme chyby.'|v }}</figcaption>
+</figure>
 
 {# ───────── LEKTOR ───────── #}
 <section class="lektor" id="lektor" aria-labelledby="lektor-h">
