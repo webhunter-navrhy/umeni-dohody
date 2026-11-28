@@ -54,6 +54,24 @@
     {
       "text": "Otázky",
       "href": "#otazky"
+    },
+    {
+      "text": "Kontakt",
+      "href": "#kontakt"
+    }
+  ],
+  "pravni": [
+    {
+      "text": "Obchodní podmínky",
+      "href": "https://umenidohody.cz/povinne-nalezitosti/obchodni-podminky/"
+    },
+    {
+      "text": "GDPR",
+      "href": "https://umenidohody.cz/povinne-nalezitosti/gdpr/"
+    },
+    {
+      "text": "Ochrana osobních údajů",
+      "href": "https://umenidohody.cz/povinne-nalezitosti/ochrana-osobnich-udaju/"
     }
   ]
 }

@@ -75,7 +75,7 @@
   </div>
   <div class="wrap paticka-spodek">
     <p>© Umění dohody – trénink vyjednávání</p>
-    <p><a href="https://ondrejvojacek.cz/obchodni-podminky/">Obchodní podmínky</a><a href="https://ondrejvojacek.cz/gdpr/">Ochrana osobních údajů</a></p>
+    <p class="pravni">{% for l in site.pravni %}<a href="{{ l.href }}">{{ l.text }}</a>{% endfor %}</p>
   </div>
 </footer>
 

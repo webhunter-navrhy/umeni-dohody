@@ -229,37 +229,53 @@
  ],
  "reference": {
   "hlavni": {
-   "text": "Je to jeden z mála kurzů soft-skill zaměření, u kterého jsem zažil viditelný a významný nárůst v dovednostech. Dvoudenní školení obsahuje správný mix teorie, příkladů a praktických cvičení. Praktických „simulací“ vyjednávání ve dvojicích jsme za 2 dny zažili více než 6. Překvapilo nás, že okamžitě po absolvování kurzu jsme byli schopni v jednáních a ve vyjednáváních naučené praktiky dost sebevědomě používat a s dobrými výsledky.",
+   "uvod": "Kurz Vyjednávání pana Vojáčka stojí za to.",
+   "odstavce": [
+    "Je to jeden z mála kurzů soft-skill zaměření, u kterého jsem zažil viditelný a významný nárůst v dovednostech. Dvoudenní školení obsahuje správný mix teorie, příkladů a praktických cvičení. Praktických „simulací“ vyjednávání ve dvojicích jsme za 2 dny zažili více než 6. Překvapilo nás, že okamžitě po absolvování kurzu jsme byli schopni v jednáních a ve vyjednáváních naučené praktiky dost sebevědomě používat a s dobrými výsledky.",
+    "Ondřej Vojáček strávil mnoho času, aby nám ze své expertní praxe předal možná to nejdůležitější – správný myšlenkový přístup k vyjednávání. Na vlastní kůži jsem si potvrdil, že správný mindset vyjednávání je mocný a také jiný, než by se mohlo na první pohled zdát.",
+    "Všem, kteří ve své praxi vyjednávání používají, takže skoro všichni, kurz vřele doporučuji!"
+   ],
    "kdo": "Patrik Nový",
    "role": "Director, KB SmartSolutions + FinTech + Crypto/Blockchain",
-   "zdroj": "reference z LinkedInu"
+   "zdroj": "Reference z LinkedInu"
   },
   "dalsi": [
    {
-    "text": "Jednání s obchodními partnery je mojí pracovní náplní již řadu let, přesto mě tento kurz přiučil spoustě nových technik… Je vhodný jak pro zkušené, tak i pro začínající vyjednavače.",
+    "text": "Absolvoval jsem kurz vyjednávání v délce tří dnů s doc. Ondřejem Vojáčkem. Jednání s obchodními partnery je mojí pracovní náplní již řadu let, přesto mě tento kurz přiučil spoustě nových technik, umožnil mi podívat se na způsob vyjednávání i z teoretického pohledu a zároveň si je rovnou vyzkoušet v praxi na připravených simulacích. Rád tento kurz doporučuji všem, kteří mají zájem o vyjednávání. Je vhodný jak pro zkušené, tak i pro začínající vyjednavače. Pan Vojáček připravuje kurz na míru dle požadavků a praxe klientů. Skvělý kurz. Děkuji.",
     "kdo": "Zdeněk Havelka",
     "role": "Senior Category Manager, Lagardère Travel Retail"
    },
    {
-    "text": "Konečně jsem měla čas zamyslet se nad vlastními slabinami, jak si na ně dát pozor, a zároveň rozpoznat způsob vyjednávání protistrany.",
+    "text": "Kurz byl velmi přínosný. Konečně jsem měla čas zamyslet se nad vlastními slabinami, jak si na ně dát pozor, a zároveň rozpoznat způsob vyjednávání protistrany. Pomocí vyjednávacích metod a správně vedeného jednání lze dosáhnout výrazně lepších výsledků obou zúčastněných stran. Skvělé poznatky, poznání a sebereflexe!",
     "kdo": "Markéta Častková",
     "role": "Category Manager, Lagardère Travel Retail"
    },
    {
-    "text": "Kurz předčil v dobrém všechna má očekávání, a to i přesto, že můj kolega ho vychválil, a tím pádem jsem do kurzu šel už tak s dost vysokým očekáváním (kotvou).",
+    "text": "Kurz Strategie a psychologie ve vyjednávání předčil v dobrém všechna má očekávání, a to i přesto, že můj kolega (který ho absolvoval přede mnou) ho vychválil, a tím pádem jsem do kurzu šel už tak s dost vysokým očekáváním (kotvou). Skvělý jak na znalosti, tak na nácvik vyjednávání. Díky!!!",
     "kdo": "účastník tréninku",
-    "role": "Digiteq Automotive"
-   },
-   {
-    "text": "V prosinci naši kolegové z obchodního oddělení absolvovali tento dvoudenní trénink a pro velký úspěch si nakonec, i přes náročnost tréninku, přidali třetí setkání i v březnu!",
-    "kdo": "Lagardère Travel Retail",
-    "role": "firemní příspěvek na LinkedInu, 21. 3. 2024"
+    "role": "Digiteq Automotive",
+    "kotva": true
    }
   ],
   "digiteq_ziskate": {
    "text": "Z tréninku si odnáším řadu podnětů, přestože to byl můj už několikerý kurz vyjednávání. Velkým kladem byl trénink na konkrétních simulacích vyjednávání: skvělé do praxe.",
    "kdo": "účastník tréninku",
    "role": "Digiteq Automotive"
+  },
+  "digiteq_navody": {
+   "text": "Pan Vojáček nám předal řadu návodů, jak při vyjednávání zcela konkrétně postupovat. Celkově hodnotím školení velmi pozitivně a určitě by bylo vhodné jej po nějaké době opakovat.",
+   "kdo": "účastník tréninku",
+   "role": "Digiteq Automotive"
+  },
+  "lagardere": {
+   "kdo": "Lagardère Travel Retail",
+   "zdroj": "příspěvek na LinkedInu",
+   "datum": "21. 3. 2024",
+   "odstavce": [
+    "Chtěli bychom sdílet skvělou zkušenost z tréninku #VYJEDNÁVÁNÍ… V prosinci naši kolegové z obchodního oddělení absolvovali tento 2denní trénink a pro velký úspěch si nakonec, i přes náročnost tréninku, přidali třetí setkání i v březnu!",
+    "Probrali teorii Harvardského i FBI vyjednávání. Celé 2 dny trénovali vyjednávání na simulacích, rozebírali své postupy a dostávali zcela konkrétní doporučení, která jsou skvělá pro praxi. Simulace vyjednávání byly opravdu intenzivní, takže se kolegové rozhodně nenudili.",
+    "Vše bylo pojato přirozeně a s důrazem na praktickou část, a tak vše, co se naučili, mělo ihned vazbu na konkrétní techniky vyjednávání a je přenosné do praxe. Díky, Ondřeji, za skvělé školení, bylo to opravdu intenzivní a velmi obohacující!"
+   ]
   }
  },
  "loga": [
@@ -366,6 +382,23 @@
   {
    "q": "Hodí se, když už jsem kurz vyjednávání absolvoval?",
    "a": "Účastníci to tak popisují: „Z tréninku si odnáším řadu podnětů, přestože to byl můj už několikerý kurz vyjednávání.“ Rozdíl dělají simulace – každý den 3⁠–⁠4 jednání s rozborem."
+  }
+ ],
+ "spojime": [
+  {
+   "id": "psychologie",
+   "nazev": "Psychologie vyjednávání",
+   "text": "Naučím vás ty nejlepší triky z psychologie ovlivňování."
+  },
+  {
+   "id": "techniky",
+   "nazev": "Strategie, techniky",
+   "text": "Naučíte se účinné techniky a myslet jako vyjednavač."
+  },
+  {
+   "id": "simulace",
+   "nazev": "Trénink vyjednávání",
+   "text": "Přenesete vše do praxe a budete to umět ihned použít."
   }
  ]
 }

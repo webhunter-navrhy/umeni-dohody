@@ -107,23 +107,51 @@
   <div class="wrap">
     <header class="sekce-hlava">
       <p class="cislo-sekce">03 <span>Program</span></p>
-      <h2 id="program-h">Program po dnech</h2>
+      <h2 id="program-h">Program tréninku</h2>
       <p class="sekce-lede">{{ 'První dva dny s odstupem jednoho týdne, třetí den zhruba po šesti týdnech. Mezitím si techniky vyzkoušíte ve skutečných jednáních.'|v }}</p>
     </header>
 
+    <div class="spojime">
+      <figure class="venn" aria-hidden="true">
+        <svg viewBox="16 36 408 372" role="presentation">
+          <g class="venn-kruhy">
+            <circle class="vk vk-1" cx="150" cy="160" r="114" pathLength="1"/>
+            <circle class="vk vk-2" cx="290" cy="160" r="114" pathLength="1"/>
+            <circle class="vk vk-3" cx="220" cy="280" r="114" pathLength="1"/>
+          </g>
+          <g class="venn-popisy">
+            <text x="100" y="128" text-anchor="middle"><tspan class="vp-c" x="100">I</tspan><tspan x="100" dy="24">Psychologie</tspan></text>
+            <text x="340" y="122" text-anchor="middle"><tspan class="vp-c" x="340">II</tspan><tspan x="340" dy="24">Strategie</tspan><tspan x="340" dy="21">a techniky</tspan></text>
+            <text x="220" y="336" text-anchor="middle"><tspan class="vp-c" x="220">III</tspan><tspan x="220" dy="24">Trénink</tspan></text>
+            <text class="vp-stred" x="220" y="212" text-anchor="middle">dohoda</text>
+          </g>
+        </svg>
+      </figure>
+      <div class="spojime-text">
+        <h3 class="spojime-nadpis">Spojíme 3 věci</h3>
+        <ol class="spojime-seznam">
+          {% for x in o.spojime %}
+          <li><a href="#modul-{{ x.id }}"><span class="spojime-c">{{ ['I','II','III'][loop.index0] }}</span><strong>{{ x.nazev }}</strong><span class="spojime-t">{{ x.text|v }}</span></a></li>
+          {% endfor %}
+        </ol>
+      </div>
+    </div>
+
+    <h3 class="harmonogram-nadpis">Vyjednávat se naučíte takto</h3>
+
     <ol class="harmonogram">
       {% for k in o.prubeh %}
-      <li class="krok krok-{{ k.typ }}">
+      <li class="krok krok-{{ k.typ }}" style="--i:{{ loop.index0 }}">
         <p class="krok-co">{{ k.co }}</p>
         <p class="krok-text">{{ k.text|v }}</p>
       </li>
       {% endfor %}
     </ol>
 
-    {% set rl = o.reference.dalsi[3] %}
+    {% set rl = o.reference.digiteq_navody %}
     <blockquote class="okrajovy-citat">
       <p>„{{ rl.text|v }}“</p>
-      <footer><strong>{{ rl.kdo }}</strong>, {{ rl.role }}</footer>
+      <footer><strong>{{ rl.kdo|capitalize }}</strong>, {{ rl.role }}</footer>
     </blockquote>
 
     <div class="osnova">
@@ -164,6 +192,7 @@
       <h2 id="lektor-h">doc. Ing. Ondřej Vojáček, Ph.D.</h2>
       <p class="lektor-role">Vyjednavač, konzultant, lektor</p>
       <p class="lektor-lede">{{ 'Trénink připravený a vedený profesionálem, který denně vyjednává. Kurzy jsou postavené na 17 letech praxe reálného vyjednávání.'|v }}</p>
+      <p class="lektor-vlastni">{{ '„Mám bohaté zkušenosti z konzultačního businessu i mezinárodních vyjednávání.“'|v }}</p>
       <dl class="lektor-cisla">
         <div><dt>14 mld. Kč</dt><dd>{{ 'výjimky, které vyjednal pro Českou energetiku'|v }}</dd></div>
         <div><dt>10 mld. Kč</dt><dd>{{ 'dotačních prostředků – vyjednávací strategie pro český stát, jak je udržet v ČR'|v }}</dd></div>
@@ -181,9 +210,12 @@
       <div class="ref-hlavni-text">
         <p class="cislo-sekce cislo-svetle">05 <span>Reference</span></p>
         <h2 id="reference-h" class="sr-only">Reference účastníků</h2>
+        {% set h = o.reference.hlavni %}
         <blockquote>
-          <p>„{{ o.reference.hlavni.text|v }}“</p>
-          <footer><strong>{{ o.reference.hlavni.kdo }}</strong><span>{{ o.reference.hlavni.role }}</span></footer>
+          <p class="ref-uvod">„{{ h.uvod|v }}</p>
+          {% for od in h.odstavce %}<p>{{ od|v }}{% if loop.last %}“{% endif %}</p>
+          {% endfor %}
+          <footer><strong>{{ h.kdo }}</strong><span>{{ h.role }}</span><span class="ref-zdroj">{{ h.zdroj }}</span></footer>
         </blockquote>
       </div>
       <figure class="ref-foto">
@@ -205,6 +237,19 @@
       </li>
       {% endfor %}
     </ul>
+  </div>
+  {% set lg = o.reference.lagardere %}
+  <div class="wrap">
+    <article class="prispevek" aria-labelledby="prispevek-h">
+      <header class="prispevek-hlava">
+        <p class="prispevek-zdroj">{{ lg.zdroj|capitalize }} · <time datetime="2024-03-21">{{ lg.datum }}</time></p>
+        <h3 id="prispevek-h">{{ lg.kdo }}</h3>
+      </header>
+      <div class="prispevek-text">
+        {% for od in lg.odstavce %}<p>{{ od|v }}</p>
+        {% endfor %}
+      </div>
+    </article>
   </div>
 </section>
 
@@ -265,7 +310,7 @@
       <p class="cislo-sekce">07 <span>Otázky</span></p>
       <h2 id="otazky-h">Časté otázky</h2>
       <p>Nenašli jste odpověď? Napište nebo zavolejte.</p>
-      <p class="faq-kontakt"><a href="mailto:{{ site.kontakt.email }}">{{ site.kontakt.email }}</a><a href="tel:{{ site.kontakt.telefon|replace(' ', '') }}">{{ site.kontakt.telefon }}</a></p>
+      <p><a class="odkaz-sipka" href="#kontakt">Položit dotaz</a></p>
       <figure class="faq-foto">
         {{ img('MAR07321-1.jpg', 'Lektor s úsměvem u notebooku na konci tréninkového dne', sizes='(max-width: 1040px) 100vw, 34vw') }}
       </figure>
@@ -278,6 +323,26 @@
       </details>
       {% endfor %}
     </div>
+  </div>
+</section>
+
+{# ───────── KONTAKT ───────── #}
+<section class="kontakt" id="kontakt" aria-labelledby="kontakt-h">
+  <div class="kontakt-grid">
+    <div class="kontakt-text">
+      <p class="cislo-sekce">08 <span>Kontakt</span></p>
+      <h2 id="kontakt-h">{{ 'Nejste si jistí, že je kurz pro vás?'|v }}</h2>
+      <p class="sekce-lede">{{ 'Řešíte něco, na čem vám hodně záleží? Pojďme to probrat a uvidíme, co pro vás můžu udělat.'|v }}</p>
+      <dl class="kontakt-udaje">
+        <div><dt>Telefon</dt><dd><a href="tel:{{ site.kontakt.telefon|replace(' ', '') }}">{{ site.kontakt.telefon }}</a></dd></div>
+        <div><dt>E-mail</dt><dd><a href="mailto:{{ site.kontakt.email }}">{{ site.kontakt.email }}</a></dd></div>
+      </dl>
+      <p class="kontakt-nebo">{{ 'nebo mi nechte vzkaz, já se Vám ozvu zpět.'|v }}</p>
+      {% include "_dotaz.html" %}
+    </div>
+    <figure class="kontakt-foto">
+      {{ img('A13A0372-1.jpg', 'doc. Ing. Ondřej Vojáček, Ph.D. s úsměvem u jednacího stolu', sizes='(max-width: 1040px) 100vw, 44vw') }}
+    </figure>
   </div>
 </section>
 

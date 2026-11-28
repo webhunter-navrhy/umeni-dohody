@@ -8,7 +8,7 @@
       var endpoint = f.getAttribute('data-endpoint');
       stav.className = 'formular-stav';
       if (demo || !endpoint) {
-        stav.textContent = 'Ukázka návrhu: registrace se zatím nikam neodesílá.';
+        stav.textContent = f.getAttribute('data-demo-text') || 'Ukázka návrhu: registrace se zatím nikam neodesílá.';
         stav.classList.add('ok');
         return;
       }

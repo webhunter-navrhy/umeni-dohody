@@ -1,0 +1,16 @@
+{# Kontaktní dotaz – stejný endpoint jako registrace, jiný předmět. #}
+<form class="formular formular-dotaz" id="dotaz-form" method="post" {% if site.formular.endpoint and not site.formular.demo %}action="{{ site.formular.endpoint }}"{% endif %} data-endpoint="{{ site.formular.endpoint }}" data-demo="{{ 1 if site.formular.demo or not site.formular.endpoint else 0 }}" data-demo-text="Ukázka návrhu: dotaz se zatím nikam neodesílá.">
+  <label class="pole">Jméno a příjmení <input name="jmeno" autocomplete="name" required></label>
+  <label class="pole">E-mail <input name="email" type="email" autocomplete="email" required></label>
+  <label class="pole pole-cele">Telefon <input name="telefon" type="tel" autocomplete="tel"></label>
+  <label class="pole pole-cele">Váš dotaz
+    <textarea name="zprava" rows="4" required></textarea>
+  </label>
+  <div class="past" aria-hidden="true"><label>Nevyplňovat <input name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+  <input type="hidden" name="_subject" value="Dotaz z webu Umění dohody">
+  <div class="formular-spodek">
+    <button type="submit" class="btn btn-cta">Odeslat dotaz</button>
+    <p class="formular-pozn">{{ 'Vaše osobní údaje budou použity pouze pro účely vyřešení vašeho dotazu.'|v }} <a href="https://umenidohody.cz/povinne-nalezitosti/gdpr/">GDPR</a></p>
+  </div>
+  <p class="formular-stav" role="status" aria-live="polite"></p>
+</form>
