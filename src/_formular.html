@@ -1,11 +1,23 @@
-{# Kontaktní formulář. Endpoint a demo režim z _data/site.json (formular.endpoint, formular.demo). #}
-<form class="formular" method="post" {% if site.formular.endpoint and not site.formular.demo %}action="{{ site.formular.endpoint }}"{% endif %} data-endpoint="{{ site.formular.endpoint }}" data-demo="{{ 1 if site.formular.demo or not site.formular.endpoint else 0 }}">
-  <label>Jméno <input name="jmeno" autocomplete="name" required></label>
-  <label>E-mail <input name="email" type="email" autocomplete="email" required></label>
-  <label>Telefon <input name="telefon" type="tel" autocomplete="tel"></label>
-  <label>Zpráva <textarea name="zprava" rows="5" required></textarea></label>
+{# Registrační formulář. Endpoint a demo režim z _data/site.json (formular.endpoint, formular.demo). #}
+<form class="formular" id="registrace-form" method="post" {% if site.formular.endpoint and not site.formular.demo %}action="{{ site.formular.endpoint }}"{% endif %} data-endpoint="{{ site.formular.endpoint }}" data-demo="{{ 1 if site.formular.demo or not site.formular.endpoint else 0 }}">
+  <label class="pole pole-cele">Termín
+    <select name="termin" required data-termin>
+      {% for t in data.obsah.terminy %}<option value="{{ t.popis }}"{% if loop.first %} selected{% endif %}>{{ t.popis }}</option>
+      {% endfor %}<option value="Firemní trénink na míru">Firemní trénink jen pro naši firmu</option>
+    </select>
+  </label>
+  <label class="pole">Jméno a příjmení <input name="jmeno" autocomplete="name" required></label>
+  <label class="pole">Firma <input name="firma" autocomplete="organization"></label>
+  <label class="pole">E-mail <input name="email" type="email" autocomplete="email" required></label>
+  <label class="pole">Telefon <input name="telefon" type="tel" autocomplete="tel"></label>
+  <label class="pole pole-cele"><span>Co nejčastěji vyjednáváte? <span class="nepovinne">nepovinné</span></span>
+    <textarea name="zprava" rows="3"></textarea>
+  </label>
   <div class="past" aria-hidden="true"><label>Nevyplňovat <input name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
   <input type="hidden" name="_subject" value="{{ site.formular.predmet }}">
-  <button type="submit">Odeslat</button>
+  <div class="formular-spodek">
+    <button type="submit" class="btn btn-cta btn-velky">Odeslat registraci</button>
+    <p class="formular-pozn">Po registraci přejdete k objednávce a platbě. Odesláním souhlasíte se <a href="https://ondrejvojacek.cz/obchodni-podminky/">zpracováním osobních údajů</a>.</p>
+  </div>
   <p class="formular-stav" role="status" aria-live="polite"></p>
 </form>

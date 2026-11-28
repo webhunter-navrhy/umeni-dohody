@@ -4,12 +4,12 @@
   "url": "https://webhunter-navrhy.github.io/umeni-dohody/",
   "base": "/umeni-dohody/",
   "lang": "cs",
-  "popis": "Třídenní trénink vyjednávání v Praze pro 6–10 lidí. Psychologie, techniky a 3–4 simulace denně s rozborem. Vede doc. Ondřej Vojáček, vyjednavač od roku 2009.",
+  "popis": "Třídenní trénink vyjednávání v Praze pro 6–10 lidí. Psychologie, techniky a 3⁠–⁠4 simulace denně s rozborem. Vede doc. Ondřej Vojáček, vyjednavač od roku 2009.",
   "navrh": true,
   "domena": "",
   "og_image": "A13A0163.jpg",
   "logo": "logo.svg",
-  "theme_color": "#f2ebdf",
+  "theme_color": "#0e5c80",
   "typ": "EducationalOrganization",
   "ico": "03253384",
   "kontakt": {
@@ -28,32 +28,32 @@
   "formular": {
     "endpoint": "",
     "demo": true,
-    "predmet": "Přihláška na trénink vyjednávání"
+    "predmet": "Registrace na trénink vyjednávání Umění dohody"
   },
   "nav": [
     {
-      "text": "Co se naučíte",
-      "href": "#naucite"
+      "text": "Pro koho",
+      "href": "#pro-koho"
     },
     {
-      "text": "Osnova",
-      "href": "#osnova"
-    },
-    {
-      "text": "Zkuste si kolo",
-      "href": "#kolo"
-    },
-    {
-      "text": "Průběh",
-      "href": "#prubeh"
+      "text": "Program",
+      "href": "#program"
     },
     {
       "text": "Lektor",
       "href": "#lektor"
     },
     {
+      "text": "Reference",
+      "href": "#reference"
+    },
+    {
       "text": "Termíny",
       "href": "#terminy"
+    },
+    {
+      "text": "Otázky",
+      "href": "#otazky"
     }
   ]
 }

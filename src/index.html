@@ -1,279 +1,244 @@
 {% extends "_base.html" %}
-{% set titulek = 'Umění dohody – třídenní trénink vyjednávání | Ondřej Vojáček' %}
-{% set cesta = '' %}
 {% set o = data.obsah %}
-{% macro namitka(id) -%}
-{% for n in data.obsah.namitky if n.id == id %}<p class="namitka"><span class="namitka-kdo">Říkáte si</span><span class="namitka-text">„{{ n.text|v }}“</span></p>{% endfor %}
-{%- endmacro %}
+{% set t0 = o.terminy[0] %}
 {% block obsah %}
 
-<section class="hero" aria-labelledby="hero-nadpis">
-  <div class="hero-text">
-    <p class="nadtitul">Umění dohody · veřejný trénink vyjednávání</p>
-    <h1 id="hero-nadpis">Vyjednávejte jako špičky z&nbsp;Harvardu, FBI a&nbsp;Yale</h1>
-    <p class="hero-podtitul">Třídenní komplexní trénink, který z&nbsp;vás udělá mistry za jednacím stolem. Vede ho doc. Ondřej Vojáček, vyjednavač, který klienty zastupuje od roku 2009.</p>
-    <div class="hero-akce">
-      <a class="btn" href="#terminy">Termíny a přihláška</a>
-      <a class="odkaz-sipka" href="#kolo">Zkusit si jedno kolo</a>
+{# ───────── HERO ───────── #}
+<section class="hero" aria-labelledby="hero-h">
+  <div class="hero-grid">
+    <div class="hero-text">
+      <p class="nadtitul">Otevřený program <span aria-hidden="true">—</span> trénink vyjednávání</p>
+      <h1 id="hero-h">Umění dohody</h1>
+      <p class="hero-lede">{{ 'Třídenní komplexní trénink, který z vás udělá mistry za jednacím stolem. Vyjednávejte jako špičky z Harvardu, FBI a Yale.'|v }}</p>
+      <p class="hero-lektor">{{ 'Vede doc. Ing. Ondřej Vojáček, Ph.D. – vyjednavač, který své klienty zastupuje při důležitých jednáních od roku 2009.'|v }}</p>
+      <div class="hero-akce">
+        <a class="btn btn-cta btn-velky" href="#registrace">Registrace na trénink</a>
+        <a class="odkaz-sipka" href="#program">Program tréninku</a>
+      </div>
     </div>
-    <dl class="hero-fakta">
-      <div><dt>Délka</dt><dd>3 dny</dd></div>
-      <div><dt>Skupina</dt><dd>6–10 lidí</dd></div>
-      <div><dt>Simulace</dt><dd>3–4 denně</dd></div>
-      <div><dt>Cena</dt><dd>44&nbsp;000 Kč</dd></div>
-    </dl>
+    <figure class="hero-foto">
+      {{ img('A13A0163.jpg', 'Ondřej Vojáček vede trénink vyjednávání před skupinou účastníků', sizes='(max-width: 900px) 100vw, 55vw') }}
+      <figcaption>Den 1 · teorie a techniky, mezi nimi 3–4 simulace vyjednávání s rozborem</figcaption>
+    </figure>
   </div>
-  <figure class="hero-foto">
-    {{ img('A13A0163.jpg', 'Ondřej Vojáček vede trénink vyjednávání v sále s dřevěnými trámy, účastníci sedí u stolů', sizes='(min-width: 64rem) 52vw, 100vw') }}
-  </figure>
-  <button class="hero-otazky" type="button" data-otevri-otazky>
-    <span class="hero-otazky-pocet"><span data-hotovo>0</span> z {{ o.namitky|length }}</span>
-    <span>Máte pochybnosti? Projdeme je postupně, jednu po druhé.</span>
-  </button>
+
+  <div class="fakta">
+    <div class="wrap fakta-in">
+      <dl class="fakta-seznam">
+        <div><dt>Nejbližší termín</dt><dd>{{ t0.dny|join(' · ') }}</dd></div>
+        <div><dt>Rozsah</dt><dd>3 dny</dd></div>
+        <div><dt>Místo</dt><dd>Praha a okolí</dd></div>
+        <div><dt>Skupina</dt><dd>6–10 účastníků</dd></div>
+        <div class="fakta-cena"><dt>Cena za účastníka</dt><dd>44 000 Kč</dd></div>
+      </dl>
+      <a class="btn btn-cta" href="#registrace">Registrace</a>
+    </div>
+    <p class="wrap fakta-pozn">Ukázka – termíny nového běhu doplníme.</p>
+  </div>
 </section>
 
-<section class="sekce naucite" id="naucite" data-sekce="naucite" aria-labelledby="naucite-nadpis">
-  <div class="wrap naucite-grid">
-    <div class="naucite-text">
-      {{ namitka('naucite') }}
-      <h2 id="naucite-nadpis">Tohle si odnesete</h2>
-      <ol class="ziskate" role="list">
-        {% for z in o.ziskate %}<li><span class="rim" aria-hidden="true">{{ ['I','II','III','IV'][loop.index0] }}</span><p>{{ z|v }}</p></li>
+{# ───────── LOGA ───────── #}
+<section class="loga" aria-labelledby="loga-h">
+  <div class="wrap">
+    <h2 id="loga-h" class="loga-nadpis">Trénink absolvovali lidé z&nbsp;firem a institucí</h2>
+    <ul class="loga-rada">
+      {% for soubor, nazev in o.loga %}<li><img src="{{ base }}loga/{{ soubor }}.png" alt="{{ nazev }}" loading="lazy" decoding="async"></li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+{# ───────── PRO KOHO ───────── #}
+<section class="sekce" id="pro-koho" aria-labelledby="pro-koho-h">
+  <div class="wrap">
+    <header class="sekce-hlava">
+      <p class="cislo-sekce">01</p>
+      <div>
+        <h2 id="pro-koho-h">Pro koho je trénink</h2>
+        <p class="sekce-lede">{{ 'Pro každého, kdo u jednacího stolu hájí peníze, podmínky nebo zájmy své organizace – a nechce zbytečně ustupovat.'|v }}</p>
+      </div>
+    </header>
+    <ul class="publikum">
+      {% for p in o.pro_koho %}
+      <li>
+        <h3>{{ p.kdo }}</h3>
+        <p>{{ p.text|v }}</p>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+
+  <div class="odnesete">
+    <div class="odnesete-foto">
+      {{ img('MAR07457.jpg', 'Simulace vyjednávání ve trojici u stolu, lektor sleduje průběh', sizes='(max-width: 900px) 100vw, 50vw') }}
+    </div>
+    <div class="odnesete-panel">
+      <h2 class="h-svetly">Co si odnesete</h2>
+      <ol class="odnesete-seznam">
+        {% for z in o.ziskate %}<li><span class="odnesete-c">{{ '%02d' % loop.index }}</span><p>{{ z|v }}</p></li>
         {% endfor %}
       </ol>
-      <blockquote class="citat-maly">
+      <blockquote class="odnesete-citat">
         <p>„{{ o.reference.digiteq_ziskate.text|v }}“</p>
         <footer>{{ o.reference.digiteq_ziskate.kdo|capitalize }}, {{ o.reference.digiteq_ziskate.role }}</footer>
       </blockquote>
     </div>
-    <figure class="naucite-foto">
-      {{ img('MAR07408.jpg', 'Simulace vyjednávání: dvě účastnice u stolu nad zadáním', sizes='(min-width: 64rem) 42vw, 100vw') }}
-    </figure>
   </div>
 </section>
 
-<section class="sekce osnova" id="osnova" data-sekce="osnova" aria-labelledby="osnova-nadpis">
+{# ───────── PROGRAM ───────── #}
+<section class="sekce sekce-pisek" id="program" aria-labelledby="program-h">
   <div class="wrap">
-    <div class="osnova-hlava">
+    <header class="sekce-hlava">
+      <p class="cislo-sekce">02</p>
       <div>
-        {{ namitka('osnova') }}
-        <h2 id="osnova-nadpis">Spojíme tři věci</h2>
+        <h2 id="program-h">Program po dnech</h2>
+        <p class="sekce-lede">{{ 'První dva dny s odstupem jednoho týdne, třetí den zhruba po šesti týdnech. Mezitím si techniky vyzkoušíte ve skutečných jednáních.'|v }}</p>
       </div>
-      <p class="osnova-uvod">Psychologii, techniky a&nbsp;trénink. Teorie je vždy jen tolik, kolik potřebujete u&nbsp;stolu, a&nbsp;hned ji zkoušíte naostro.</p>
-    </div>
-    <div class="osnova-zalozky" role="tablist" aria-label="Bloky osnovy" hidden>
-      {% for b in o.osnova %}<button type="button" role="tab" id="zal-{{ b.id }}" aria-controls="blok-{{ b.id }}" aria-selected="{{ 'true' if loop.first else 'false' }}" tabindex="{{ '0' if loop.first else '-1' }}"><span class="zal-nazev">{{ b.kratce }}</span><span class="zal-pocet">{{ b.body|length }} témat</span></button>{% endfor %}
-    </div>
-    <div class="osnova-bloky">
-      {% for b in o.osnova %}
-      <div class="osnova-blok" id="blok-{{ b.id }}" role="tabpanel" aria-labelledby="zal-{{ b.id }}">
-        <div class="blok-hlava">
-          <h3>{{ b.nazev|v }}</h3>
-          <p>{{ b.uvod|v }}</p>
-          {% if b.id == 'psychologie' %}{{ img('A13A0331.jpg', 'Lektor u promítaného slajdu vysvětluje účastníkům psychologii vyjednávání', sizes='(min-width: 64rem) 30vw, 100vw', cls='blok-foto') }}
-          {% elif b.id == 'techniky' %}{{ img('MAR07241.jpg', 'Lektor u tabule v prosvětleném sále', sizes='(min-width: 64rem) 30vw, 100vw', cls='blok-foto') }}
-          {% else %}{{ img('MAR07466.jpg', 'Účastnice tréninku během simulace vyjednávání u stolu', sizes='(min-width: 64rem) 30vw, 100vw', cls='blok-foto') }}{% endif %}
-        </div>
-        <ul class="blok-body" role="list">
-          {% for bod in b.body %}<li>{{ bod|v }}</li>
-          {% endfor %}
-        </ul>
-      </div>
-      {% endfor %}
-    </div>
-  </div>
-</section>
+    </header>
 
-<section class="kolo" id="kolo" data-sekce="kolo" aria-labelledby="kolo-nadpis">
-  <div class="wrap">
-    <div class="kolo-hlava">
-      <div class="kolo-hlava-text">
-        {{ namitka('kolo') }}
-        <h2 id="kolo-nadpis">Zkuste si jedno kolo</h2>
-        <p class="kolo-zadani">{{ o.hra.zadani|v }} Odehrajte tři její tahy. Přesně takové si na tréninku rozebíráme.</p>
-      </div>
-      <figure class="kolo-foto">
-        {{ img('MAR07457.jpg', 'Dvojice účastníků vyjednává během simulace, na stole papíry se zadáním', sizes='(min-width: 64rem) 34vw, 100vw') }}
-      </figure>
-    </div>
-
-    <div class="hra" data-hra>
-      <script type="application/json" id="hra-data">{{ o.hra|tojson }}</script>
-      <div class="hra-stul">
-        <p class="hra-tah" aria-live="polite"><span data-tah-cislo>Tah 1 ze 3</span> · <span data-tah-nazev>{{ o.hra.tahy[0].nazev }}</span></p>
-        <p class="hra-kdo">Nákupčí:</p>
-        <p class="hra-replika" data-replika>„{{ o.hra.tahy[0].replika|v }}“</p>
-        <p class="hra-kdo">Vy:</p>
-        <div class="hra-moznosti" data-moznosti>
-          {% for m in o.hra.tahy[0].moznosti %}<button type="button" class="moznost" data-i="{{ loop.index0 }}" disabled>{{ m.text|v }}</button>{% endfor %}
-        </div>
-        <div class="hra-rozbor" data-rozbor aria-live="polite" hidden>
-          <p class="rozbor-verdikt" data-verdikt></p>
-          <p data-rozbor-text></p>
-          <p class="rozbor-tema">Z osnovy: <span data-tema></span></p>
-          <button type="button" class="btn-svetly" data-dalsi>Další tah</button>
-        </div>
-        <div class="hra-konec" data-konec aria-live="polite" hidden>
-          <p class="konec-skore" data-skore></p>
-          <p data-konec-text></p>
-          <div class="konec-akce">
-            <a class="btn" href="#terminy">Vyzkoušet naostro na tréninku</a>
-            <button type="button" class="btn-svetly" data-znovu>Hrát znovu</button>
-          </div>
-        </div>
-        <p class="hra-bezjs">Hratelná ukázka potřebuje JavaScript. Na tréninku odehrajete 3–4 skutečné simulace denně a&nbsp;každou s&nbsp;lektorem rozeberete.</p>
-      </div>
-      <aside class="hra-zapis" aria-label="Stav jednání">
-        <p class="zapis-stitek">Cena na stole</p>
-        <p class="zapis-cena"><span data-cena>480&nbsp;000</span>&nbsp;Kč</p>
-        <p class="zapis-pod">Vaše nabídka {{ '{:,}'.format(o.hra.start * 1000)|replace(',', ' ') }}&nbsp;Kč · její rozpočet {{ '{:,}'.format(o.hra.kotva * 1000)|replace(',', ' ') }}&nbsp;Kč</p>
-        <p class="zapis-stitek zapis-stitek-2">Zápis z&nbsp;jednání</p>
-        <ol class="zapis-seznam" data-zapis role="list">
-          <li class="zapis-prazdny">Zatím nic. Jednání začíná.</li>
-        </ol>
-        <p class="hra-pozn">Zjednodušená ukázka se smyšlenými čísly. Skutečné simulace jsou delší, ve dvojicích a&nbsp;s&nbsp;rozborem lektora.</p>
-      </aside>
-    </div>
-  </div>
-</section>
-
-<section class="sekce prubeh" id="prubeh" data-sekce="prubeh" aria-labelledby="prubeh-nadpis">
-  <div class="wrap">
-    <div class="prubeh-hlava">
-      {{ namitka('prubeh') }}
-      <h2 id="prubeh-nadpis">Nebudou to tři dny v&nbsp;kuse</h2>
-      <p class="prubeh-uvod">Trénink je rozložený zhruba do dvou měsíců. Mezi setkáními vyjednáváte ve své práci a&nbsp;na třetí den přinesete skutečné případy.</p>
-    </div>
-    <ol class="osa" role="list">
-      {% for p in o.prubeh %}<li class="osa-{{ p.typ }}"><p class="osa-co">{{ p.co|v }}</p><span class="osa-usek" aria-hidden="true"></span><p class="osa-text">{{ p.text|v }}</p></li>
+    <ol class="harmonogram">
+      {% for k in o.prubeh %}
+      <li class="krok krok-{{ k.typ }}">
+        <p class="krok-co">{{ k.co }}</p>
+        <p class="krok-text">{{ k.text|v }}</p>
+      </li>
       {% endfor %}
     </ol>
-  </div>
-  <figure class="prubeh-foto">
-    {{ img('A13A0210.jpg', 'Sál tréninku s dlouhým stolem, trámovým stropem a účastníky během výkladu', sizes='100vw') }}
-  </figure>
-</section>
 
-<section class="sekce pro-koho" id="pro-koho" data-sekce="pro-koho" aria-labelledby="pro-koho-nadpis">
-  <div class="wrap pro-koho-grid">
-    <figure class="pro-koho-foto">
-      {{ img('MAR07312.jpg', 'Lektor rozdává účastníkům zadání simulace', sizes='(min-width: 64rem) 40vw, 100vw') }}
-    </figure>
-    <div>
-      {{ namitka('pro-koho') }}
-      <h2 id="pro-koho-nadpis">Pro každého, kdo jedná o&nbsp;penězích, podmínkách a&nbsp;zájmech</h2>
-      <dl class="role">
-        {% for r in o.pro_koho %}<div><dt>{{ r.kdo }}</dt><dd>{{ r.text|v }}</dd></div>
-        {% endfor %}
-      </dl>
-      <blockquote class="citat-maly">
-        <p>„{{ o.reference.dalsi[0].text|v }}“</p>
-        <footer>{{ o.reference.dalsi[0].kdo }}, {{ o.reference.dalsi[0].role }}</footer>
-      </blockquote>
-    </div>
-  </div>
-</section>
-
-<section class="sekce lektor" id="lektor" data-sekce="lektor" aria-labelledby="lektor-nadpis">
-  <div class="lektor-grid">
-    <figure class="lektor-foto">
-      {{ img('A13A0372-1.jpg', 'Ondřej Vojáček s úsměvem u jednacího stolu', sizes='(min-width: 64rem) 50vw, 100vw') }}
-    </figure>
-    <div class="lektor-text">
-      {{ namitka('lektor') }}
-      <h2 id="lektor-nadpis"><span class="lektor-titul">doc. Ing.</span> Ondřej Vojáček<span class="lektor-titul">, Ph.D.</span></h2>
-      <p class="lektor-role">Vyjednavač, konzultant, lektor. Trénink připravuje a&nbsp;vede profesionál, který denně vyjednává.</p>
-      <dl class="lektor-cisla">
-        <div><dt>14 mld. Kč</dt><dd>výjimky, které vyjednal pro českou energetiku</dd></div>
-        <div><dt>10 mld. Kč</dt><dd>dotačních prostředků udržených v&nbsp;ČR díky jeho vyjednávací strategii pro stát</dd></div>
-        <div><dt>od 2009</dt><dd>zastupuje klienty v&nbsp;důležitých jednáních i&nbsp;sporech</dd></div>
-        <div><dt>13 let</dt><dd>učí vyjednávat; trénink stojí na 17&nbsp;letech praxe</dd></div>
-      </dl>
-      <p class="lektor-claim">Přestaňte ustupovat. Jděte si pro výsledek.</p>
-      <a class="odkaz-sipka" href="https://ondrejvojacek.cz/">Víc o&nbsp;lektorovi na ondrejvojacek.cz</a>
-    </div>
-  </div>
-</section>
-
-<section class="sekce reference" id="reference" data-sekce="reference" aria-labelledby="reference-nadpis">
-  <div class="wrap">
-    {{ namitka('reference') }}
-    <h2 id="reference-nadpis" class="sr-only">Reference účastníků</h2>
-    <blockquote class="citat-velky">
-      <p>„{{ o.reference.hlavni.text|v }}“</p>
-      <footer><strong>{{ o.reference.hlavni.kdo }}</strong> · {{ o.reference.hlavni.role }} <span class="zdroj">({{ o.reference.hlavni.zdroj }})</span></footer>
-    </blockquote>
-    <div class="citaty">
-      {% for c in o.reference.dalsi[1:] %}<blockquote>
-        <p>„{{ c.text|v }}“</p>
-        <footer>{{ c.kdo|capitalize if c.kdo.startswith('účastník') else c.kdo }}, {{ c.role }}</footer>
-      </blockquote>
+    <div class="osnova">
+      <h3 class="osnova-nadpis">Obsah tréninku</h3>
+      {% for m in o.osnova %}
+      <article class="modul" id="modul-{{ m.id }}">
+        <div class="modul-hlava">
+          <p class="modul-c">{{ ['I','II','III'][loop.index0] }}</p>
+          <h4>{{ m.nazev|v }}</h4>
+          <p class="modul-uvod">{{ m.uvod|v }}</p>
+        </div>
+        <ul class="modul-body{% if m.body|length > 6 %} dva-sloupce{% endif %}">
+          {% for b in m.body %}<li>{{ b|v }}</li>
+          {% endfor %}
+        </ul>
+      </article>
       {% endfor %}
     </div>
-    <div class="loga">
-      <p class="loga-nadpis">Školil a&nbsp;radil mimo jiné lidem z</p>
-      <ul class="loga-seznam" role="list">
-        {% for l in o.loga %}<li class="l-{{ l[0] }}"><img src="{{ base }}loga/{{ l[0] }}.png?v=1" alt="{{ l[1] }}" loading="lazy" decoding="async"></li>
-        {% endfor %}
-      </ul>
+  </div>
+</section>
+
+{# ───────── LEKTOR ───────── #}
+<section class="sekce lektor" id="lektor" aria-labelledby="lektor-h">
+  <div class="wrap lektor-grid">
+    <figure class="lektor-foto">
+      {{ img('A13A0529.jpg', 'doc. Ing. Ondřej Vojáček, Ph.D. vysvětluje u jednacího stolu', sizes='(max-width: 900px) 100vw, 42vw') }}
+    </figure>
+    <div class="lektor-text">
+      <p class="cislo-sekce">03 <span>Lektor</span></p>
+      <h2 id="lektor-h">doc. Ing. Ondřej Vojáček, Ph.D.</h2>
+      <p class="lektor-role">Vyjednavač, konzultant, lektor</p>
+      <p class="lektor-lede">{{ 'Trénink připravený a vedený profesionálem, který denně vyjednává. Kurzy jsou postavené na 17 letech praxe reálného vyjednávání.'|v }}</p>
+      <dl class="lektor-cisla">
+        <div><dt>14 mld. Kč</dt><dd>{{ 'výjimky, které vyjednal pro Českou energetiku'|v }}</dd></div>
+        <div><dt>10 mld. Kč</dt><dd>{{ 'dotačních prostředků – vyjednávací strategie pro český stát, jak je udržet v ČR'|v }}</dd></div>
+        <div><dt>od 2009</dt><dd>{{ 'zastupuje klienty při důležitých jednáních i ve sporných případech'|v }}</dd></div>
+        <div><dt>13 let</dt><dd>{{ 'učí klienty vyjednávat; je autorem tohoto tréninku'|v }}</dd></div>
+      </dl>
+      <blockquote class="lektor-citat"><p>„Přestaňte ustupovat. Jděte si pro výsledek.“</p></blockquote>
     </div>
   </div>
 </section>
 
-<section class="sekce terminy" id="terminy" data-sekce="terminy" aria-labelledby="terminy-nadpis">
-  <div class="wrap terminy-grid">
-    <div class="terminy-info">
-      {{ namitka('terminy') }}
-      <h2 id="terminy-nadpis">Termíny a&nbsp;přihláška</h2>
-      <p class="cena"><span class="cena-cislo">44&nbsp;000&nbsp;Kč</span><span class="cena-pod">za účastníka, celý třídenní trénink</span></p>
-      <ul class="terminy-fakta" role="list">
-        <li><strong>3 dny</strong> rozložené zhruba do dvou měsíců</li>
-        <li><strong>6–10 účastníků</strong>, trénink se koná od šesti přihlášených</li>
-        <li><strong>Praha</strong> a&nbsp;blízké okolí, místo upřesníme přihlášeným</li>
-        <li><strong>Po registraci</strong> přejdete rovnou k&nbsp;online objednávce a&nbsp;platbě</li>
-      </ul>
-      <figure class="terminy-foto">
-        {{ img('MAR07345.jpg', 'Lektor mluví s účastníky, kteří sedí v kruhu na židlích', sizes='(min-width: 64rem) 36vw, 100vw') }}
+{# ───────── REFERENCE ───────── #}
+<section class="reference" id="reference" aria-labelledby="reference-h">
+  <div class="ref-hlavni">
+    <div class="wrap ref-hlavni-grid">
+      <div class="ref-hlavni-text">
+        <p class="cislo-sekce cislo-svetle">04 <span>Reference</span></p>
+        <h2 id="reference-h" class="sr-only">Reference účastníků</h2>
+        <blockquote>
+          <p>„{{ o.reference.hlavni.text|v }}“</p>
+          <footer><strong>{{ o.reference.hlavni.kdo }}</strong><span>{{ o.reference.hlavni.role }}</span></footer>
+        </blockquote>
+      </div>
+      <figure class="ref-foto">
+        {{ img('MAR07408.jpg', 'Účastnice tréninku gestikuluje při simulaci, lektor se směje', sizes='(max-width: 900px) 100vw, 36vw') }}
       </figure>
     </div>
-
-    <form class="formular prihlaska" method="post" action="{{ site.formular.endpoint or '#' }}" data-endpoint="{{ site.formular.endpoint }}" data-demo="{{ 1 if site.formular.demo or not site.formular.endpoint else 0 }}">
-      <fieldset class="termin-volba">
-        <legend>Vyberte termín</legend>
-        {% for t in o.terminy %}<label class="termin">
-          <input type="radio" name="termin" value="{{ t.popis }}" {{ 'checked' if loop.first }} required>
-          <span class="termin-stitek">ukázka – termíny 2027 doplníme</span>
-          <span class="termin-dny">{% for d in t.dny %}<span><b>{{ d }}</b><small>{{ loop.index }}. den</small></span>{% endfor %}</span>
-        </label>
-        {% endfor %}
-        <label class="termin termin-jiny">
-          <input type="radio" name="termin" value="jiný termín / firemní trénink">
-          <span class="termin-jiny-text">Jiný termín nebo trénink jen pro naši firmu</span>
-        </label>
-      </fieldset>
-      <div class="pole-mrizka">
-        <label class="pole"><span>Jméno a&nbsp;příjmení</span><input name="jmeno" autocomplete="name" required></label>
-        <label class="pole"><span>E-mail</span><input type="email" name="email" autocomplete="email" required></label>
-        <label class="pole"><span>Telefon</span><input type="tel" name="telefon" autocomplete="tel"></label>
-        <label class="pole"><span>Firma a&nbsp;IČO <i>(pro fakturu)</i></span><input name="firma" autocomplete="organization"></label>
-        <label class="pole pole-uzke"><span>Počet účastníků</span><input type="number" name="pocet" min="1" max="10" value="1" inputmode="numeric"></label>
-        <label class="pole pole-cela"><span>Co ve vyjednávání nejčastěji řešíte? <i>(nepovinné)</i></span><textarea name="poznamka" rows="3"></textarea></label>
-      </div>
-      <label class="souhlas"><input type="checkbox" name="souhlas" required> <span>Souhlasím s&nbsp;<a href="https://ondrejvojacek.cz/obchodni-podminky/">obchodními podmínkami</a> a&nbsp;beru na vědomí <a href="https://ondrejvojacek.cz/gdpr/">zpracování osobních údajů</a>.</span></label>
-      <div class="past" aria-hidden="true"><label>Nevyplňovat <input name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
-      <input type="hidden" name="_subject" value="{{ site.formular.predmet }}">
-      <button type="submit" class="btn btn-velky">Registrovat a&nbsp;přejít k&nbsp;platbě</button>
-      <p class="formular-stav" role="status" aria-live="polite"></p>
-    </form>
+  </div>
+  <div class="wrap">
+    <ul class="ref-dalsi">
+      {% for r in o.reference.dalsi %}
+      <li>
+        <blockquote>
+          <p>„{{ r.text|v }}“</p>
+          <footer><strong>{{ r.kdo|capitalize if r.kdo == 'účastník tréninku' else r.kdo }}</strong><span>{{ r.role }}</span></footer>
+        </blockquote>
+      </li>
+      {% endfor %}
+    </ul>
   </div>
 </section>
 
-<section class="sekce faq" id="faq" aria-labelledby="faq-nadpis">
+{# ───────── TERMÍNY + REGISTRACE ───────── #}
+<section class="sekce terminy" id="terminy" aria-labelledby="terminy-h">
+  <div class="wrap">
+    <header class="sekce-hlava">
+      <p class="cislo-sekce">05</p>
+      <div>
+        <h2 id="terminy-h">Termíny a registrace</h2>
+        <p class="sekce-lede">{{ 'Trénink se uskuteční při naplnění minimální kapacity šesti účastníků. Přesné místo v Praze nebo blízkém okolí upřesníme přihlášeným.'|v }}</p>
+      </div>
+    </header>
+
+    <div class="terminy-grid">
+      <div class="terminy-levy">
+        <table class="tabulka">
+          <caption class="sr-only">Vypsané termíny tréninku</caption>
+          <thead><tr><th scope="col">Termín</th><th scope="col">Místo</th><th scope="col">Cena</th><th scope="col"><span class="sr-only">Akce</span></th></tr></thead>
+          <tbody>
+            {% for t in o.terminy %}
+            <tr>
+              <td data-l="Termín"><span class="t-dny">{% for d in t.dny %}<span>{{ d }}</span>{% endfor %}</span><span class="t-popis">{{ t.popis }}</span></td>
+              <td data-l="Místo">Praha a okolí</td>
+              <td data-l="Cena">44 000 Kč</td>
+              <td><a class="btn btn-obrys" href="#registrace" data-vyber="{{ t.popis }}">Vybrat termín</a></td>
+            </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+        <p class="pozn-ukazka">Ukázka – termíny nového běhu doplníme.</p>
+
+        <ul class="podminky">
+          <li><strong>Formát</strong>{{ 'Den 1 a Den 2 s týdenním odstupem, Den 3 zhruba po šesti týdnech praxe.'|v }}</li>
+          <li><strong>Skupina</strong>{{ '6–10 účastníků, 3–4 simulace vyjednávání každý den.'|v }}</li>
+          <li><strong>Platba</strong>{{ 'Po registraci přejdete k online objednávce a platbě.'|v }}</li>
+          <li><strong>Pro firmy</strong>{{ 'Trénink lze připravit jen pro váš tým, na míru vaší praxi.'|v }}</li>
+        </ul>
+      </div>
+
+      <div class="registrace" id="registrace">
+        <div class="registrace-hlava">
+          <h3>Registrace</h3>
+          <p><span class="registrace-cena">44 000 Kč</span> za účastníka · 3 dny</p>
+        </div>
+        {% include "_formular.html" %}
+      </div>
+    </div>
+  </div>
+</section>
+
+{# ───────── FAQ ───────── #}
+<section class="sekce sekce-pisek" id="otazky" aria-labelledby="otazky-h">
   <div class="wrap faq-grid">
-    <h2 id="faq-nadpis">Časté otázky</h2>
-    <div class="faq-seznam">
-      {% for f in o.faq %}<details{{ ' open' if loop.first }}>
-        <summary>{{ f.q|v }}</summary>
+    <div class="faq-levy">
+      <p class="cislo-sekce">06</p>
+      <h2 id="otazky-h">Časté otázky</h2>
+      <p>Nenašli jste odpověď? Napište nebo zavolejte.</p>
+      <p class="faq-kontakt"><a href="mailto:{{ site.kontakt.email }}">{{ site.kontakt.email }}</a><a href="tel:{{ site.kontakt.telefon|replace(' ', '') }}">{{ site.kontakt.telefon }}</a></p>
+    </div>
+    <div class="faq">
+      {% for f in o.faq %}
+      <details{% if loop.first %} open{% endif %}>
+        <summary>{{ f.q }}</summary>
         <p>{{ f.a|v }}</p>
       </details>
       {% endfor %}
@@ -281,17 +246,12 @@
   </div>
 </section>
 
-<section class="sekce kontakt" id="kontakt" aria-labelledby="kontakt-nadpis">
-  <div class="wrap kontakt-grid">
-    <figure class="kontakt-foto">
-      {{ img('A13A0529.jpg', 'Ondřej Vojáček gestikuluje při výkladu', sizes='(min-width: 64rem) 40vw, 100vw') }}
-    </figure>
-    <div class="kontakt-text">
-      <h2 id="kontakt-nadpis">Nejste si jistí, že je kurz pro vás?</h2>
-      <p>Řešíte něco, na čem vám hodně záleží? Pojďme to probrat a&nbsp;uvidíme, co pro vás můžu udělat.</p>
-      <p class="kontakt-udaje"><a href="tel:+420731407976">+420 731 407 976</a><a href="mailto:{{ site.kontakt.email }}">{{ site.kontakt.email }}</a></p>
-      <p class="kontakt-pod">Nebo mi napište, já se vám ozvu zpět.</p>
-    </div>
+{# ───────── ZÁVĚR ───────── #}
+<section class="zaver" aria-label="Registrace">
+  <div class="wrap zaver-in">
+    <p class="zaver-text">Přestaňte ustupovat.<br><em>Jděte si pro výsledek.</em></p>
+    <a class="btn btn-cta btn-velky" href="#registrace">Registrace na trénink</a>
   </div>
 </section>
+
 {% endblock %}
