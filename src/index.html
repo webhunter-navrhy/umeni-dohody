@@ -1,6 +1,11 @@
 {% extends "_base.html" %}
 {% set o = data.obsah %}
 {% set t0 = o.terminy[0] %}
+{% set mfoto = {
+  'psychologie': ('A13A0163.jpg', 'Lektor u projekce se zásadami psychologie ovlivňování: commitment, autorita, sociální důkaz', '62% 40%'),
+  'techniky': ('MAR07241.jpg', 'Lektor vysvětluje rezervační cenu u promítnutého slajdu, účastníci si dělají poznámky', '50% 40%'),
+  'simulace': ('MAR07448.jpg', 'Simulace vyjednávání ve trojici u stolu s podklady', '50% 45%')
+} %}
 {% block obsah %}
 
 {# ───────── HERO ───────── #}
@@ -8,32 +13,23 @@
   <div class="hero-grid">
     <div class="hero-text">
       <p class="nadtitul">Otevřený program <span aria-hidden="true">—</span> trénink vyjednávání</p>
-      <h1 id="hero-h">Umění dohody</h1>
+      <h1 id="hero-h">Umění <span>dohody</span></h1>
       <p class="hero-lede">{{ 'Třídenní komplexní trénink, který z vás udělá mistry za jednacím stolem. Vyjednávejte jako špičky z Harvardu, FBI a Yale.'|v }}</p>
-      <p class="hero-lektor">{{ 'Vede doc. Ing. Ondřej Vojáček, Ph.D. – vyjednavač, který své klienty zastupuje při důležitých jednáních od roku 2009.'|v }}</p>
       <div class="hero-akce">
         <a class="btn btn-cta btn-velky" href="#registrace">Registrace na trénink</a>
         <a class="odkaz-sipka" href="#program">Program tréninku</a>
       </div>
+      <dl class="hero-fakta">
+        <div><dt>Nejbližší termín</dt><dd>{{ t0.dny|join(' · ') }}</dd></div>
+        <div><dt>3 dny · Praha a okolí</dt><dd>6–10 účastníků</dd></div>
+        <div><dt>Cena za účastníka</dt><dd>44 000 Kč</dd></div>
+      </dl>
+      <p class="fakta-pozn">Ukázka – termíny nového běhu doplníme.</p>
     </div>
     <figure class="hero-foto">
-      {{ img('A13A0163.jpg', 'Ondřej Vojáček vede trénink vyjednávání před skupinou účastníků', sizes='(max-width: 900px) 100vw, 55vw') }}
-      <figcaption>Den 1 · teorie a techniky, mezi nimi 3–4 simulace vyjednávání s rozborem</figcaption>
+      {{ img('A13A0059.jpg', 'doc. Ing. Ondřej Vojáček, Ph.D. vysvětluje účastníkům tréninku vyjednávání', sizes='(max-width: 1040px) 100vw, 54vw') }}
+      <figcaption>{{ 'Vede doc. Ing. Ondřej Vojáček, Ph.D. – vyjednavač, který své klienty zastupuje při důležitých jednáních od roku 2009.'|v }}</figcaption>
     </figure>
-  </div>
-
-  <div class="fakta">
-    <div class="wrap fakta-in">
-      <dl class="fakta-seznam">
-        <div><dt>Nejbližší termín</dt><dd>{{ t0.dny|join(' · ') }}</dd></div>
-        <div><dt>Rozsah</dt><dd>3 dny</dd></div>
-        <div><dt>Místo</dt><dd>Praha a okolí</dd></div>
-        <div><dt>Skupina</dt><dd>6–10 účastníků</dd></div>
-        <div class="fakta-cena"><dt>Cena za účastníka</dt><dd>44 000 Kč</dd></div>
-      </dl>
-      <a class="btn btn-cta" href="#registrace">Registrace</a>
-    </div>
-    <p class="wrap fakta-pozn">Ukázka – termíny nového běhu doplníme.</p>
   </div>
 </section>
 
@@ -49,40 +45,57 @@
 </section>
 
 {# ───────── PRO KOHO ───────── #}
-<section class="sekce" id="pro-koho" aria-labelledby="pro-koho-h">
+<section class="sekce pro-koho" id="pro-koho" aria-labelledby="pro-koho-h">
   <div class="wrap">
     <header class="sekce-hlava">
-      <p class="cislo-sekce">01</p>
-      <div>
-        <h2 id="pro-koho-h">Pro koho je trénink</h2>
-        <p class="sekce-lede">{{ 'Pro každého, kdo u jednacího stolu hájí peníze, podmínky nebo zájmy své organizace – a nechce zbytečně ustupovat.'|v }}</p>
-      </div>
+      <p class="cislo-sekce">01 <span>Pro koho</span></p>
+      <h2 id="pro-koho-h">Pro koho je trénink</h2>
+      <p class="sekce-lede">{{ 'Pro každého, kdo u jednacího stolu hájí peníze, podmínky nebo zájmy své organizace – a nechce zbytečně ustupovat.'|v }}</p>
     </header>
-    <ul class="publikum">
-      {% for p in o.pro_koho %}
-      <li>
-        <h3>{{ p.kdo }}</h3>
-        <p>{{ p.text|v }}</p>
-      </li>
-      {% endfor %}
-    </ul>
-  </div>
-
-  <div class="odnesete">
-    <div class="odnesete-foto">
-      {{ img('MAR07457.jpg', 'Simulace vyjednávání ve trojici u stolu, lektor sleduje průběh', sizes='(max-width: 900px) 100vw, 50vw') }}
-    </div>
-    <div class="odnesete-panel">
-      <h2 class="h-svetly">Co si odnesete</h2>
-      <ol class="odnesete-seznam">
-        {% for z in o.ziskate %}<li><span class="odnesete-c">{{ '%02d' % loop.index }}</span><p>{{ z|v }}</p></li>
+    <div class="pro-koho-grid">
+      <figure class="pro-koho-foto">
+        {{ img('MAR07345.jpg', 'Účastníci tréninku s podklady k simulaci, vedle nich lektor', sizes='(max-width: 1040px) 100vw, 40vw') }}
+      </figure>
+      <ol class="publikum">
+        {% for p in o.pro_koho %}
+        <li>
+          <span class="publikum-c" aria-hidden="true">{{ ['i','ii','iii','iv'][loop.index0] }}</span>
+          <h3>{{ p.kdo }}</h3>
+          <p>{{ p.text|v }}</p>
+        </li>
         {% endfor %}
       </ol>
-      <blockquote class="odnesete-citat">
-        <p>„{{ o.reference.digiteq_ziskate.text|v }}“</p>
-        <footer>{{ o.reference.digiteq_ziskate.kdo|capitalize }}, {{ o.reference.digiteq_ziskate.role }}</footer>
-      </blockquote>
     </div>
+  </div>
+</section>
+
+{# ───────── FOTO PÁS ───────── #}
+<figure class="pas" aria-label="Z tréninku">
+  {{ img('A13A0210.jpg', 'Celá skupina u jednacího stolu, lektor vpředu u projekce', sizes='100vw', cls='pas-img') }}
+  <figcaption class="wrap"><span>Den 1</span>{{ 'Teorie a techniky, mezi nimi 3–4 simulace vyjednávání s rozborem.'|v }}</figcaption>
+</figure>
+
+{# ───────── CO SI ODNESETE ───────── #}
+<section class="odnesete" aria-labelledby="odnesete-h">
+  <div class="odnesete-panel">
+    <p class="cislo-sekce cislo-svetle">02 <span>Výsledek</span></p>
+    <h2 id="odnesete-h" class="h-svetly">Co si odnesete</h2>
+    <ol class="odnesete-seznam">
+      {% for z in o.ziskate %}<li><span class="odnesete-c">{{ '%02d' % loop.index }}</span><p>{{ z|v }}</p></li>
+      {% endfor %}
+    </ol>
+  </div>
+  <div class="odnesete-foto">
+    {{ img('MAR07457.jpg', 'Simulace vyjednávání ve trojici u stolu, lektor sleduje průběh', sizes='(max-width: 1040px) 100vw, 50vw') }}
+  </div>
+</section>
+
+<section class="citat-pas" aria-label="Reference účastníka">
+  <div class="wrap">
+    <blockquote class="velky-citat">
+      <p>„{{ o.reference.digiteq_ziskate.text|v }}“</p>
+      <footer>{{ o.reference.digiteq_ziskate.kdo|capitalize }}, <span>{{ o.reference.digiteq_ziskate.role }}</span></footer>
+    </blockquote>
   </div>
 </section>
 
@@ -90,11 +103,9 @@
 <section class="sekce sekce-pisek" id="program" aria-labelledby="program-h">
   <div class="wrap">
     <header class="sekce-hlava">
-      <p class="cislo-sekce">02</p>
-      <div>
-        <h2 id="program-h">Program po dnech</h2>
-        <p class="sekce-lede">{{ 'První dva dny s odstupem jednoho týdne, třetí den zhruba po šesti týdnech. Mezitím si techniky vyzkoušíte ve skutečných jednáních.'|v }}</p>
-      </div>
+      <p class="cislo-sekce">03 <span>Program</span></p>
+      <h2 id="program-h">Program po dnech</h2>
+      <p class="sekce-lede">{{ 'První dva dny s odstupem jednoho týdne, třetí den zhruba po šesti týdnech. Mezitím si techniky vyzkoušíte ve skutečných jednáních.'|v }}</p>
     </header>
 
     <ol class="harmonogram">
@@ -106,14 +117,22 @@
       {% endfor %}
     </ol>
 
+    {% set rl = o.reference.dalsi[3] %}
+    <blockquote class="okrajovy-citat">
+      <p>„{{ rl.text|v }}“</p>
+      <footer><strong>{{ rl.kdo }}</strong>, {{ rl.role }}</footer>
+    </blockquote>
+
     <div class="osnova">
       <h3 class="osnova-nadpis">Obsah tréninku</h3>
       {% for m in o.osnova %}
+      {% set f = mfoto.get(m.id) %}
       <article class="modul" id="modul-{{ m.id }}">
         <div class="modul-hlava">
           <p class="modul-c">{{ ['I','II','III'][loop.index0] }}</p>
           <h4>{{ m.nazev|v }}</h4>
           <p class="modul-uvod">{{ m.uvod|v }}</p>
+          {% if f %}<figure class="modul-foto">{{ img(f[0], f[1], sizes='(max-width: 1040px) 100vw, 34vw', styl='object-position:' ~ f[2]) }}</figure>{% endif %}
         </div>
         <ul class="modul-body{% if m.body|length > 6 %} dva-sloupce{% endif %}">
           {% for b in m.body %}<li>{{ b|v }}</li>
@@ -126,13 +145,13 @@
 </section>
 
 {# ───────── LEKTOR ───────── #}
-<section class="sekce lektor" id="lektor" aria-labelledby="lektor-h">
-  <div class="wrap lektor-grid">
+<section class="lektor" id="lektor" aria-labelledby="lektor-h">
+  <div class="lektor-grid">
     <figure class="lektor-foto">
-      {{ img('A13A0529.jpg', 'doc. Ing. Ondřej Vojáček, Ph.D. vysvětluje u jednacího stolu', sizes='(max-width: 900px) 100vw, 42vw') }}
+      {{ img('A13A0529.jpg', 'doc. Ing. Ondřej Vojáček, Ph.D. vysvětluje u jednacího stolu', sizes='(max-width: 1040px) 100vw, 46vw') }}
     </figure>
     <div class="lektor-text">
-      <p class="cislo-sekce">03 <span>Lektor</span></p>
+      <p class="cislo-sekce">04 <span>Lektor</span></p>
       <h2 id="lektor-h">doc. Ing. Ondřej Vojáček, Ph.D.</h2>
       <p class="lektor-role">Vyjednavač, konzultant, lektor</p>
       <p class="lektor-lede">{{ 'Trénink připravený a vedený profesionálem, který denně vyjednává. Kurzy jsou postavené na 17 letech praxe reálného vyjednávání.'|v }}</p>
@@ -142,7 +161,6 @@
         <div><dt>od 2009</dt><dd>{{ 'zastupuje klienty při důležitých jednáních i ve sporných případech'|v }}</dd></div>
         <div><dt>13 let</dt><dd>{{ 'učí klienty vyjednávat; je autorem tohoto tréninku'|v }}</dd></div>
       </dl>
-      <blockquote class="lektor-citat"><p>„Přestaňte ustupovat. Jděte si pro výsledek.“</p></blockquote>
     </div>
   </div>
 </section>
@@ -152,7 +170,7 @@
   <div class="ref-hlavni">
     <div class="wrap ref-hlavni-grid">
       <div class="ref-hlavni-text">
-        <p class="cislo-sekce cislo-svetle">04 <span>Reference</span></p>
+        <p class="cislo-sekce cislo-svetle">05 <span>Reference</span></p>
         <h2 id="reference-h" class="sr-only">Reference účastníků</h2>
         <blockquote>
           <p>„{{ o.reference.hlavni.text|v }}“</p>
@@ -160,13 +178,16 @@
         </blockquote>
       </div>
       <figure class="ref-foto">
-        {{ img('MAR07408.jpg', 'Účastnice tréninku gestikuluje při simulaci, lektor se směje', sizes='(max-width: 900px) 100vw, 36vw') }}
+        {{ img('MAR07408.jpg', 'Účastnice tréninku gestikuluje při simulaci, lektor se směje', sizes='(max-width: 1040px) 100vw, 36vw') }}
       </figure>
     </div>
   </div>
-  <div class="wrap">
+  <div class="wrap ref-dalsi-grid">
+    <figure class="ref-dalsi-foto">
+      {{ img('MAR07365.jpg', 'Účastníci tréninku s lektorem rozebírají zadání simulace', sizes='(max-width: 1040px) 100vw, 40vw') }}
+    </figure>
     <ul class="ref-dalsi">
-      {% for r in o.reference.dalsi %}
+      {% for r in o.reference.dalsi[:3] %}
       <li>
         <blockquote>
           <p>„{{ r.text|v }}“</p>
@@ -182,11 +203,9 @@
 <section class="sekce terminy" id="terminy" aria-labelledby="terminy-h">
   <div class="wrap">
     <header class="sekce-hlava">
-      <p class="cislo-sekce">05</p>
-      <div>
-        <h2 id="terminy-h">Termíny a registrace</h2>
-        <p class="sekce-lede">{{ 'Trénink se uskuteční při naplnění minimální kapacity šesti účastníků. Přesné místo v Praze nebo blízkém okolí upřesníme přihlášeným.'|v }}</p>
-      </div>
+      <p class="cislo-sekce">06 <span>Termíny</span></p>
+      <h2 id="terminy-h">Termíny a registrace</h2>
+      <p class="sekce-lede">{{ 'Trénink se uskuteční při naplnění minimální kapacity šesti účastníků. Přesné místo v Praze nebo blízkém okolí upřesníme přihlášeným.'|v }}</p>
     </header>
 
     <div class="terminy-grid">
@@ -213,6 +232,10 @@
           <li><strong>Platba</strong>{{ 'Po registraci přejdete k online objednávce a platbě.'|v }}</li>
           <li><strong>Pro firmy</strong>{{ 'Trénink lze připravit jen pro váš tým, na míru vaší praxi.'|v }}</li>
         </ul>
+
+        <figure class="terminy-foto">
+          {{ img('MAR07312.jpg', 'Lektor rozdává účastníkům zadání další simulace', sizes='(max-width: 1040px) 100vw, 52vw') }}
+        </figure>
       </div>
 
       <div class="registrace" id="registrace">
@@ -230,10 +253,13 @@
 <section class="sekce sekce-pisek" id="otazky" aria-labelledby="otazky-h">
   <div class="wrap faq-grid">
     <div class="faq-levy">
-      <p class="cislo-sekce">06</p>
+      <p class="cislo-sekce">07 <span>Otázky</span></p>
       <h2 id="otazky-h">Časté otázky</h2>
       <p>Nenašli jste odpověď? Napište nebo zavolejte.</p>
       <p class="faq-kontakt"><a href="mailto:{{ site.kontakt.email }}">{{ site.kontakt.email }}</a><a href="tel:{{ site.kontakt.telefon|replace(' ', '') }}">{{ site.kontakt.telefon }}</a></p>
+      <figure class="faq-foto">
+        {{ img('MAR07321-1.jpg', 'Lektor s úsměvem u notebooku na konci tréninkového dne', sizes='(max-width: 1040px) 100vw, 34vw') }}
+      </figure>
     </div>
     <div class="faq">
       {% for f in o.faq %}
@@ -248,6 +274,7 @@
 
 {# ───────── ZÁVĚR ───────── #}
 <section class="zaver" aria-label="Registrace">
+  {{ img('MAR07300-1.jpg', '', sizes='100vw', cls='zaver-img') }}
   <div class="wrap zaver-in">
     <p class="zaver-text">Přestaňte ustupovat.<br><em>Jděte si pro výsledek.</em></p>
     <a class="btn btn-cta btn-velky" href="#registrace">Registrace na trénink</a>
